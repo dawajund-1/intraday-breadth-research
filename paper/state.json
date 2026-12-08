@@ -2,7 +2,7 @@
  "schema": 2,
  "initialized_utc": "2026-10-10T18:16:33Z",
  "bar_guard": {
-  "bar_id": "2026-12-04",
+  "bar_id": "2026-12-07",
   "decided": true
  },
  "slots": [
@@ -54,47 +54,39 @@
   {
    "id": 4,
    "position": {
-    "ticker": "ALL",
-    "entry_bar": "2026-12-01",
-    "entry_px_usd": 261.7200012207031,
-    "shares": 0.10186458763431751,
+    "ticker": "CMCSA",
+    "entry_bar": "2026-12-07",
+    "entry_px_usd": 25.15999984741211,
+    "shares": 1.0596184483976527,
     "basis_sar": 99.975,
     "stake_sar": 100.0,
-    "opened_utc": "2026-12-02T17:18:17Z"
+    "opened_utc": "2026-12-08T07:27:56Z"
    },
-   "realized_pl_sar": 11.017025864037691,
-   "purified_sar": 2.0060314489368323,
-   "closed_trades": 6
+   "realized_pl_sar": 13.352150957413386,
+   "purified_sar": 2.239543958274402,
+   "closed_trades": 7
   },
   {
    "id": 5,
    "position": {
-    "ticker": "BRK-B",
-    "entry_bar": "2026-12-01",
-    "entry_px_usd": 573.719970703125,
-    "shares": 0.04646866304362165,
+    "ticker": "SCHW",
+    "entry_bar": "2026-12-07",
+    "entry_px_usd": 91.19999694824219,
+    "shares": 0.2923245711853486,
     "basis_sar": 99.975,
     "stake_sar": 100.0,
-    "opened_utc": "2026-12-02T17:18:17Z"
+    "opened_utc": "2026-12-08T07:27:56Z"
    },
-   "realized_pl_sar": 4.910165538368588,
-   "purified_sar": 2.210803838248978,
-   "closed_trades": 6
+   "realized_pl_sar": 5.33116963664304,
+   "purified_sar": 2.2529042480764234,
+   "closed_trades": 7
   },
   {
    "id": 6,
-   "position": {
-    "ticker": "CL",
-    "entry_bar": "2026-12-01",
-    "entry_px_usd": 97.12000274658203,
-    "shares": 0.27450575829949975,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-12-02T17:18:17Z"
-   },
-   "realized_pl_sar": 35.23504609404918,
-   "purified_sar": 4.223160677300474,
-   "closed_trades": 9
+   "position": null,
+   "realized_pl_sar": 36.82580064380612,
+   "purified_sar": 4.3822361322761685,
+   "closed_trades": 10
   },
   {
    "id": 7,
@@ -128,18 +120,10 @@
   },
   {
    "id": 9,
-   "position": {
-    "ticker": "VRTX",
-    "entry_bar": "2026-11-30",
-    "entry_px_usd": 517.72998046875,
-    "shares": 0.05149402392316971,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-12-01T10:28:53Z"
-   },
-   "realized_pl_sar": 16.010223288532032,
-   "purified_sar": 2.488361129058676,
-   "closed_trades": 7
+   "position": null,
+   "realized_pl_sar": 21.45252912680951,
+   "purified_sar": 3.0325917128864237,
+   "closed_trades": 8
   },
   {
    "id": 10,
@@ -150,33 +134,17 @@
   },
   {
    "id": 11,
-   "position": {
-    "ticker": "KO",
-    "entry_bar": "2026-12-01",
-    "entry_px_usd": 93.9800033569336,
-    "shares": 0.28367736803270815,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-12-02T17:18:17Z"
-   },
-   "realized_pl_sar": 1.508264971878532,
-   "purified_sar": 1.1981317682328638,
-   "closed_trades": 6
+   "position": null,
+   "realized_pl_sar": 3.9931808278692955,
+   "purified_sar": 1.4466233538319402,
+   "closed_trades": 7
   },
   {
    "id": 12,
-   "position": {
-    "ticker": "KR",
-    "entry_bar": "2026-12-01",
-    "entry_px_usd": 66.30999755859375,
-    "shares": 0.40205098750670776,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-12-02T17:18:17Z"
-   },
-   "realized_pl_sar": -8.508943002799427,
-   "purified_sar": 0.6067192139421778,
-   "closed_trades": 3
+   "position": null,
+   "realized_pl_sar": -2.489603268627775,
+   "purified_sar": 1.2086531873593431,
+   "closed_trades": 4
   },
   {
    "id": 13,
@@ -247,18 +215,10 @@
   },
   {
    "id": 18,
-   "position": {
-    "ticker": "TJX",
-    "entry_bar": "2026-12-01",
-    "entry_px_usd": 136.3300018310547,
-    "shares": 0.19555490091636676,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-12-02T17:18:17Z"
-   },
-   "realized_pl_sar": 21.38703393028858,
-   "purified_sar": 2.22940014325426,
-   "closed_trades": 6
+   "position": null,
+   "realized_pl_sar": 22.051200663173333,
+   "purified_sar": 2.295816816542735,
+   "closed_trades": 7
   },
   {
    "id": 19,
@@ -277,63 +237,31 @@
   },
   {
    "id": 20,
-   "position": {
-    "ticker": "BAX",
-    "entry_bar": "2026-12-03",
-    "entry_px_usd": 25.989999771118164,
-    "shares": 1.025779154858877,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-12-03T21:23:59Z"
-   },
-   "realized_pl_sar": 22.03987094457311,
-   "purified_sar": 2.285952305222931,
-   "closed_trades": 6
+   "position": null,
+   "realized_pl_sar": 25.82212937549538,
+   "purified_sar": 2.664178148315158,
+   "closed_trades": 7
   },
   {
    "id": 21,
-   "position": {
-    "ticker": "CI",
-    "entry_bar": "2026-12-03",
-    "entry_px_usd": 269.2200012207031,
-    "shares": 0.09902681776657624,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-12-03T21:23:59Z"
-   },
-   "realized_pl_sar": -16.70116190384526,
-   "purified_sar": 0.1251660617420626,
-   "closed_trades": 4
+   "position": null,
+   "realized_pl_sar": -16.573938625375803,
+   "purified_sar": 0.1378883895890084,
+   "closed_trades": 5
   },
   {
    "id": 22,
-   "position": {
-    "ticker": "DG",
-    "entry_bar": "2026-12-03",
-    "entry_px_usd": 134.02000427246094,
-    "shares": 0.19892552716085998,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-12-03T21:23:59Z"
-   },
-   "realized_pl_sar": -2.4250263919882826,
-   "purified_sar": 0.8591288016348486,
-   "closed_trades": 3
+   "position": null,
+   "realized_pl_sar": 1.6816195082255945,
+   "purified_sar": 1.2697933916562363,
+   "closed_trades": 4
   },
   {
    "id": 23,
-   "position": {
-    "ticker": "ELV",
-    "entry_bar": "2026-12-03",
-    "entry_px_usd": 387.4700012207031,
-    "shares": 0.06880532664724784,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-12-03T21:23:59Z"
-   },
-   "realized_pl_sar": 6.16635813637437,
+   "position": null,
+   "realized_pl_sar": 5.331380432138758,
    "purified_sar": 0.7831401007992724,
-   "closed_trades": 4
+   "closed_trades": 5
   },
   {
    "id": 24,
@@ -352,134 +280,126 @@
   },
   {
    "id": 25,
-   "position": {
-    "ticker": "MCK",
-    "entry_bar": "2026-12-03",
-    "entry_px_usd": 1054.8599853515625,
-    "shares": 0.025273496359912433,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-12-03T21:23:59Z"
-   },
-   "realized_pl_sar": 6.8012353643238725,
-   "purified_sar": 0.7403803090699725,
-   "closed_trades": 3
+   "position": null,
+   "realized_pl_sar": 9.167779085370256,
+   "purified_sar": 0.9770346811746109,
+   "closed_trades": 4
   }
  ],
  "pending_orders": [
   {
-   "id": "SELL:ALL:2026-12-04",
+   "id": "SELL:AFL:2026-12-07",
    "action": "SELL",
-   "ticker": "ALL",
-   "signal_bar": "2026-12-04",
-   "rsi": 70.1458,
-   "created_utc": "2026-12-05T03:27:47Z"
+   "ticker": "AFL",
+   "signal_bar": "2026-12-07",
+   "rsi": 71.0706,
+   "created_utc": "2026-12-08T07:27:56Z"
   },
   {
-   "id": "SELL:BAX:2026-12-04",
+   "id": "SELL:EBAY:2026-12-07",
    "action": "SELL",
-   "ticker": "BAX",
-   "signal_bar": "2026-12-04",
-   "rsi": 83.8203,
-   "created_utc": "2026-12-05T03:27:47Z"
+   "ticker": "EBAY",
+   "signal_bar": "2026-12-07",
+   "rsi": 76.4981,
+   "created_utc": "2026-12-08T07:27:56Z"
   },
   {
-   "id": "SELL:BRK-B:2026-12-04",
-   "action": "SELL",
-   "ticker": "BRK-B",
-   "signal_bar": "2026-12-04",
-   "rsi": 86.9163,
-   "created_utc": "2026-12-05T03:27:47Z"
-  },
-  {
-   "id": "SELL:CI:2026-12-04",
-   "action": "SELL",
-   "ticker": "CI",
-   "signal_bar": "2026-12-04",
-   "rsi": 90.5284,
-   "created_utc": "2026-12-05T03:27:47Z"
-  },
-  {
-   "id": "SELL:CL:2026-12-04",
-   "action": "SELL",
-   "ticker": "CL",
-   "signal_bar": "2026-12-04",
-   "rsi": 75.3822,
-   "created_utc": "2026-12-05T03:27:47Z"
-  },
-  {
-   "id": "SELL:DG:2026-12-04",
-   "action": "SELL",
-   "ticker": "DG",
-   "signal_bar": "2026-12-04",
-   "rsi": 85.1561,
-   "created_utc": "2026-12-05T03:27:47Z"
-  },
-  {
-   "id": "SELL:ELV:2026-12-04",
-   "action": "SELL",
-   "ticker": "ELV",
-   "signal_bar": "2026-12-04",
-   "rsi": 77.7047,
-   "created_utc": "2026-12-05T03:27:47Z"
-  },
-  {
-   "id": "SELL:KO:2026-12-04",
-   "action": "SELL",
-   "ticker": "KO",
-   "signal_bar": "2026-12-04",
-   "rsi": 80.5491,
-   "created_utc": "2026-12-05T03:27:47Z"
-  },
-  {
-   "id": "SELL:KR:2026-12-04",
-   "action": "SELL",
-   "ticker": "KR",
-   "signal_bar": "2026-12-04",
-   "rsi": 92.2443,
-   "created_utc": "2026-12-05T03:27:47Z"
-  },
-  {
-   "id": "SELL:MCK:2026-12-04",
-   "action": "SELL",
-   "ticker": "MCK",
-   "signal_bar": "2026-12-04",
-   "rsi": 83.7374,
-   "created_utc": "2026-12-05T03:27:47Z"
-  },
-  {
-   "id": "SELL:TJX:2026-12-04",
-   "action": "SELL",
-   "ticker": "TJX",
-   "signal_bar": "2026-12-04",
-   "rsi": 73.3454,
-   "created_utc": "2026-12-05T03:27:47Z"
-  },
-  {
-   "id": "SELL:VRTX:2026-12-04",
-   "action": "SELL",
-   "ticker": "VRTX",
-   "signal_bar": "2026-12-04",
-   "rsi": 78.379,
-   "created_utc": "2026-12-05T03:27:47Z"
-  },
-  {
-   "id": "BUY:SCHW:2026-12-04",
+   "id": "BUY:BAC:2026-12-07",
    "action": "BUY",
-   "ticker": "SCHW",
-   "signal_bar": "2026-12-04",
-   "rsi": 2.0639,
-   "created_utc": "2026-12-05T03:27:47Z"
+   "ticker": "BAC",
+   "signal_bar": "2026-12-07",
+   "rsi": 2.0927,
+   "created_utc": "2026-12-08T07:27:56Z"
   },
   {
-   "id": "BUY:CMCSA:2026-12-04",
+   "id": "BUY:PRU:2026-12-07",
    "action": "BUY",
-   "ticker": "CMCSA",
-   "signal_bar": "2026-12-04",
-   "rsi": 2.8997,
-   "created_utc": "2026-12-05T03:27:47Z"
+   "ticker": "PRU",
+   "signal_bar": "2026-12-07",
+   "rsi": 3.3086,
+   "created_utc": "2026-12-08T07:27:56Z"
+  },
+  {
+   "id": "BUY:CRM:2026-12-07",
+   "action": "BUY",
+   "ticker": "CRM",
+   "signal_bar": "2026-12-07",
+   "rsi": 3.3763,
+   "created_utc": "2026-12-08T07:27:56Z"
+  },
+  {
+   "id": "BUY:ORCL:2026-12-07",
+   "action": "BUY",
+   "ticker": "ORCL",
+   "signal_bar": "2026-12-07",
+   "rsi": 3.5681,
+   "created_utc": "2026-12-08T07:27:56Z"
+  },
+  {
+   "id": "BUY:BLK:2026-12-07",
+   "action": "BUY",
+   "ticker": "BLK",
+   "signal_bar": "2026-12-07",
+   "rsi": 3.8122,
+   "created_utc": "2026-12-08T07:27:56Z"
+  },
+  {
+   "id": "BUY:USB:2026-12-07",
+   "action": "BUY",
+   "ticker": "USB",
+   "signal_bar": "2026-12-07",
+   "rsi": 5.0301,
+   "created_utc": "2026-12-08T07:27:56Z"
+  },
+  {
+   "id": "BUY:FITB:2026-12-07",
+   "action": "BUY",
+   "ticker": "FITB",
+   "signal_bar": "2026-12-07",
+   "rsi": 5.2871,
+   "created_utc": "2026-12-08T07:27:56Z"
+  },
+  {
+   "id": "BUY:PNC:2026-12-07",
+   "action": "BUY",
+   "ticker": "PNC",
+   "signal_bar": "2026-12-07",
+   "rsi": 5.2968,
+   "created_utc": "2026-12-08T07:27:56Z"
+  },
+  {
+   "id": "BUY:JPM:2026-12-07",
+   "action": "BUY",
+   "ticker": "JPM",
+   "signal_bar": "2026-12-07",
+   "rsi": 5.7568,
+   "created_utc": "2026-12-08T07:27:56Z"
+  },
+  {
+   "id": "BUY:MET:2026-12-07",
+   "action": "BUY",
+   "ticker": "MET",
+   "signal_bar": "2026-12-07",
+   "rsi": 6.244,
+   "created_utc": "2026-12-08T07:27:56Z"
+  },
+  {
+   "id": "BUY:WFC:2026-12-07",
+   "action": "BUY",
+   "ticker": "WFC",
+   "signal_bar": "2026-12-07",
+   "rsi": 6.2708,
+   "created_utc": "2026-12-08T07:27:56Z"
+  },
+  {
+   "id": "BUY:TPR:2026-12-07",
+   "action": "BUY",
+   "ticker": "TPR",
+   "signal_bar": "2026-12-07",
+   "rsi": 6.4317,
+   "created_utc": "2026-12-08T07:27:56Z"
   }
  ],
- "last_run_utc": "2026-12-05T03:27:47Z",
- "last_decided_bar": "2026-12-04"
+ "last_run_utc": "2026-12-08T07:27:56Z",
+ "last_decided_bar": "2026-12-07"
 }
