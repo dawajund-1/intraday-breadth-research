@@ -2,7 +2,7 @@
  "schema": 2,
  "initialized_utc": "2026-10-10T18:16:33Z",
  "bar_guard": {
-  "bar_id": "2026-12-08",
+  "bar_id": "2026-12-09",
   "decided": true
  },
  "slots": [
@@ -54,32 +54,32 @@
   {
    "id": 4,
    "position": {
-    "ticker": "CMCSA",
-    "entry_bar": "2026-12-07",
-    "entry_px_usd": 25.15999984741211,
-    "shares": 1.0596184483976527,
+    "ticker": "C",
+    "entry_bar": "2026-12-09",
+    "entry_px_usd": 112.55000305175781,
+    "shares": 0.23687249468789437,
     "basis_sar": 99.975,
     "stake_sar": 100.0,
-    "opened_utc": "2026-12-08T07:27:56Z"
+    "opened_utc": "2026-12-10T10:14:32Z"
    },
-   "realized_pl_sar": 13.352150957413386,
-   "purified_sar": 2.239543958274402,
-   "closed_trades": 7
+   "realized_pl_sar": 21.312035452947427,
+   "purified_sar": 3.035532407827806,
+   "closed_trades": 8
   },
   {
    "id": 5,
    "position": {
-    "ticker": "SCHW",
-    "entry_bar": "2026-12-07",
-    "entry_px_usd": 91.19999694824219,
-    "shares": 0.2923245711853486,
+    "ticker": "PEP",
+    "entry_bar": "2026-12-09",
+    "entry_px_usd": 136.4600067138672,
+    "shares": 0.19536859657277728,
     "basis_sar": 99.975,
     "stake_sar": 100.0,
-    "opened_utc": "2026-12-08T07:27:56Z"
+    "opened_utc": "2026-12-10T10:14:32Z"
    },
-   "realized_pl_sar": 5.33116963664304,
-   "purified_sar": 2.2529042480764234,
-   "closed_trades": 7
+   "realized_pl_sar": 7.7282174683870295,
+   "purified_sar": 2.4926090312508222,
+   "closed_trades": 8
   },
   {
    "id": 6,
@@ -113,18 +113,10 @@
   },
   {
    "id": 8,
-   "position": {
-    "ticker": "INTU",
-    "entry_bar": "2026-11-27",
-    "entry_px_usd": 271.94000244140625,
-    "shares": 0.09803633066357832,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-11-28T03:47:03Z"
-   },
-   "realized_pl_sar": 25.7498623422412,
-   "purified_sar": 2.781669892591276,
-   "closed_trades": 7
+   "position": null,
+   "realized_pl_sar": 30.319172728846482,
+   "purified_sar": 3.238600931251804,
+   "closed_trades": 8
   },
   {
    "id": 9,
@@ -218,18 +210,10 @@
   },
   {
    "id": 15,
-   "position": {
-    "ticker": "MSFT",
-    "entry_bar": "2026-12-01",
-    "entry_px_usd": 475.4599914550781,
-    "shares": 0.05607201547791821,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-12-02T17:18:17Z"
-   },
-   "realized_pl_sar": -0.9006245194204467,
+   "position": null,
+   "realized_pl_sar": -4.6191347023420235,
    "purified_sar": 1.4326683197517283,
-   "closed_trades": 9
+   "closed_trades": 10
   },
   {
    "id": 16,
@@ -368,54 +352,38 @@
  ],
  "pending_orders": [
   {
-   "id": "SELL:CMCSA:2026-12-08",
-   "action": "SELL",
-   "ticker": "CMCSA",
-   "signal_bar": "2026-12-08",
-   "rsi": 93.2452,
-   "created_utc": "2026-12-09T06:31:39Z"
-  },
-  {
-   "id": "SELL:INTU:2026-12-08",
-   "action": "SELL",
-   "ticker": "INTU",
-   "signal_bar": "2026-12-08",
-   "rsi": 83.9556,
-   "created_utc": "2026-12-09T06:31:39Z"
-  },
-  {
-   "id": "SELL:MSFT:2026-12-08",
-   "action": "SELL",
-   "ticker": "MSFT",
-   "signal_bar": "2026-12-08",
-   "rsi": 79.2448,
-   "created_utc": "2026-12-09T06:31:39Z"
-  },
-  {
-   "id": "SELL:SCHW:2026-12-08",
-   "action": "SELL",
-   "ticker": "SCHW",
-   "signal_bar": "2026-12-08",
-   "rsi": 88.4066,
-   "created_utc": "2026-12-09T06:31:39Z"
-  },
-  {
-   "id": "BUY:C:2026-12-08",
+   "id": "BUY:CSX:2026-12-09",
    "action": "BUY",
-   "ticker": "C",
-   "signal_bar": "2026-12-08",
-   "rsi": 3.5777,
-   "created_utc": "2026-12-09T06:31:39Z"
+   "ticker": "CSX",
+   "signal_bar": "2026-12-09",
+   "rsi": 2.1934,
+   "created_utc": "2026-12-10T10:14:32Z"
   },
   {
-   "id": "BUY:PEP:2026-12-08",
+   "id": "BUY:LUV:2026-12-09",
    "action": "BUY",
-   "ticker": "PEP",
-   "signal_bar": "2026-12-08",
-   "rsi": 4.8307,
-   "created_utc": "2026-12-09T06:31:39Z"
+   "ticker": "LUV",
+   "signal_bar": "2026-12-09",
+   "rsi": 2.9632,
+   "created_utc": "2026-12-10T10:14:32Z"
+  },
+  {
+   "id": "BUY:BA:2026-12-09",
+   "action": "BUY",
+   "ticker": "BA",
+   "signal_bar": "2026-12-09",
+   "rsi": 3.3334,
+   "created_utc": "2026-12-10T10:14:32Z"
+  },
+  {
+   "id": "BUY:SBUX:2026-12-09",
+   "action": "BUY",
+   "ticker": "SBUX",
+   "signal_bar": "2026-12-09",
+   "rsi": 3.4988,
+   "created_utc": "2026-12-10T10:14:32Z"
   }
  ],
- "last_run_utc": "2026-12-09T06:31:39Z",
- "last_decided_bar": "2026-12-08"
+ "last_run_utc": "2026-12-10T10:14:32Z",
+ "last_decided_bar": "2026-12-09"
 }
