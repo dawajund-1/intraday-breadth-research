@@ -2,7 +2,7 @@
  "schema": 2,
  "initialized_utc": "2026-10-10T18:16:33Z",
  "bar_guard": {
-  "bar_id": "2026-12-09",
+  "bar_id": "2026-12-10",
   "decided": true
  },
  "slots": [
@@ -113,7 +113,15 @@
   },
   {
    "id": 8,
-   "position": null,
+   "position": {
+    "ticker": "BA",
+    "entry_bar": "2026-12-10",
+    "entry_px_usd": 158.0399932861328,
+    "shares": 0.16869147768015802,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-11T11:27:17Z"
+   },
    "realized_pl_sar": 30.319172728846482,
    "purified_sar": 3.238600931251804,
    "closed_trades": 8
@@ -210,7 +218,15 @@
   },
   {
    "id": 15,
-   "position": null,
+   "position": {
+    "ticker": "CSX",
+    "entry_bar": "2026-12-10",
+    "entry_px_usd": 48.209999084472656,
+    "shares": 0.5529973139656537,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-11T11:27:17Z"
+   },
    "realized_pl_sar": -4.6191347023420235,
    "purified_sar": 1.4326683197517283,
    "closed_trades": 10
@@ -322,7 +338,15 @@
   },
   {
    "id": 23,
-   "position": null,
+   "position": {
+    "ticker": "LUV",
+    "entry_bar": "2026-12-10",
+    "entry_px_usd": 40.939998626708984,
+    "shares": 0.6511968953171188,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-11T11:27:17Z"
+   },
    "realized_pl_sar": 5.331380432138758,
    "purified_sar": 0.7831401007992724,
    "closed_trades": 5
@@ -344,46 +368,21 @@
   },
   {
    "id": 25,
-   "position": null,
+   "position": {
+    "ticker": "SBUX",
+    "entry_bar": "2026-12-10",
+    "entry_px_usd": 104.19000244140625,
+    "shares": 0.25587867717915536,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-11T11:27:17Z"
+   },
    "realized_pl_sar": 9.167779085370256,
    "purified_sar": 0.9770346811746109,
    "closed_trades": 4
   }
  ],
- "pending_orders": [
-  {
-   "id": "BUY:CSX:2026-12-09",
-   "action": "BUY",
-   "ticker": "CSX",
-   "signal_bar": "2026-12-09",
-   "rsi": 2.1934,
-   "created_utc": "2026-12-10T10:14:32Z"
-  },
-  {
-   "id": "BUY:LUV:2026-12-09",
-   "action": "BUY",
-   "ticker": "LUV",
-   "signal_bar": "2026-12-09",
-   "rsi": 2.9632,
-   "created_utc": "2026-12-10T10:14:32Z"
-  },
-  {
-   "id": "BUY:BA:2026-12-09",
-   "action": "BUY",
-   "ticker": "BA",
-   "signal_bar": "2026-12-09",
-   "rsi": 3.3334,
-   "created_utc": "2026-12-10T10:14:32Z"
-  },
-  {
-   "id": "BUY:SBUX:2026-12-09",
-   "action": "BUY",
-   "ticker": "SBUX",
-   "signal_bar": "2026-12-09",
-   "rsi": 3.4988,
-   "created_utc": "2026-12-10T10:14:32Z"
-  }
- ],
- "last_run_utc": "2026-12-10T10:14:32Z",
- "last_decided_bar": "2026-12-09"
+ "pending_orders": [],
+ "last_run_utc": "2026-12-11T11:27:17Z",
+ "last_decided_bar": "2026-12-10"
 }

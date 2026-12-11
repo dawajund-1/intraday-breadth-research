@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-10T10:14:32Z",
+ "generated_utc": "2026-12-11T11:27:17Z",
  "schema": 2,
  "status_banner": "Research-only paper-trading experiment. This breadth strategy failed its holdout validation and is not approved for real trading.",
  "trading_enabled": true,
@@ -38,18 +38,18 @@
   "proposed_cron_utc": "0 22 * * 1-5",
   "note": "PROPOSED, NOT ENABLED. 22:00 UTC is after the US close in both EDT (18:00 ET) and EST (17:00 ET), and 30 minutes after the unrelated live tracker's own window, so the two never contend."
  },
- "last_decided_bar": "2026-12-09",
- "last_run_utc": "2026-12-10T10:14:32Z",
+ "last_decided_bar": "2026-12-10",
+ "last_run_utc": "2026-12-11T11:27:17Z",
  "account": {
   "model": "independent_slots",
   "slots": 25,
   "capital_per_slot_sar": 100.0,
   "total_notional_sar": 2500.0,
-  "equity_sar": 2610.3735,
+  "equity_sar": 2539.5183,
   "realized_pl_sar": 184.7421,
-  "unrealized_pl_sar": -30.1865,
+  "unrealized_pl_sar": -101.0417,
   "purified_sar": 44.1822,
-  "open_positions": 21,
+  "open_positions": 25,
   "max_positions": 25,
   "closed_trades": 161
  },
@@ -60,9 +60,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": 4.4445,
    "purified_sar": 1.2721,
-   "unrealized_pl_sar": -0.2148,
+   "unrealized_pl_sar": -2.6207,
    "closed_trades": 7,
-   "value_sar": 102.9575
+   "value_sar": 100.5516
   },
   {
    "id": 2,
@@ -70,9 +70,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": -28.853,
    "purified_sar": 0.1377,
-   "unrealized_pl_sar": -3.1847,
+   "unrealized_pl_sar": -6.4527,
    "closed_trades": 4,
-   "value_sar": 67.8247
+   "value_sar": 64.5567
   },
   {
    "id": 3,
@@ -80,9 +80,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": -17.5588,
    "purified_sar": 1.1319,
-   "unrealized_pl_sar": -6.7385,
+   "unrealized_pl_sar": -8.5665,
    "closed_trades": 7,
-   "value_sar": 74.5709
+   "value_sar": 72.7429
   },
   {
    "id": 4,
@@ -90,9 +90,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": 21.312,
    "purified_sar": 3.0355,
-   "unrealized_pl_sar": 0.0,
+   "unrealized_pl_sar": -3.1623,
    "closed_trades": 8,
-   "value_sar": 118.2765
+   "value_sar": 115.1143
   },
   {
    "id": 5,
@@ -100,9 +100,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": 7.7282,
    "purified_sar": 2.4926,
-   "unrealized_pl_sar": 0.0,
+   "unrealized_pl_sar": -1.6777,
    "closed_trades": 8,
-   "value_sar": 105.2356
+   "value_sar": 103.5579
   },
   {
    "id": 6,
@@ -110,9 +110,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": 36.8258,
    "purified_sar": 4.3822,
-   "unrealized_pl_sar": 0.3902,
+   "unrealized_pl_sar": -3.8772,
    "closed_trades": 10,
-   "value_sar": 132.8338
+   "value_sar": 128.5664
   },
   {
    "id": 7,
@@ -120,13 +120,13 @@
    "stake_sar": 100.0,
    "realized_pl_sar": -4.5615,
    "purified_sar": 0.8175,
-   "unrealized_pl_sar": -4.6119,
+   "unrealized_pl_sar": -5.0285,
    "closed_trades": 5,
-   "value_sar": 90.0091
+   "value_sar": 89.5925
   },
   {
    "id": 8,
-   "ticker": null,
+   "ticker": "BA",
    "stake_sar": 100.0,
    "realized_pl_sar": 30.3192,
    "purified_sar": 3.2386,
@@ -140,9 +140,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": 21.4525,
    "purified_sar": 3.0326,
-   "unrealized_pl_sar": -4.694,
+   "unrealized_pl_sar": -7.6107,
    "closed_trades": 8,
-   "value_sar": 113.7259
+   "value_sar": 110.8092
   },
   {
    "id": 10,
@@ -150,9 +150,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": 24.1446,
    "purified_sar": 3.6689,
-   "unrealized_pl_sar": -0.7917,
+   "unrealized_pl_sar": -4.4659,
    "closed_trades": 9,
-   "value_sar": 119.684
+   "value_sar": 116.0098
   },
   {
    "id": 11,
@@ -160,9 +160,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": 3.9932,
    "purified_sar": 1.4466,
-   "unrealized_pl_sar": 0.3723,
+   "unrealized_pl_sar": -2.6797,
    "closed_trades": 7,
-   "value_sar": 102.9188
+   "value_sar": 99.8669
   },
   {
    "id": 12,
@@ -170,9 +170,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": -2.4896,
    "purified_sar": 1.2087,
-   "unrealized_pl_sar": -0.5121,
+   "unrealized_pl_sar": -8.0333,
    "closed_trades": 4,
-   "value_sar": 95.7896
+   "value_sar": 88.2684
   },
   {
    "id": 13,
@@ -180,9 +180,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": -3.7113,
    "purified_sar": 0.7184,
-   "unrealized_pl_sar": -4.0898,
+   "unrealized_pl_sar": -9.3441,
    "closed_trades": 4,
-   "value_sar": 91.4804
+   "value_sar": 86.2262
   },
   {
    "id": 14,
@@ -190,13 +190,13 @@
    "stake_sar": 100.0,
    "realized_pl_sar": 23.9809,
    "purified_sar": 2.5335,
-   "unrealized_pl_sar": 2.2324,
+   "unrealized_pl_sar": -0.4321,
    "closed_trades": 8,
-   "value_sar": 123.6798
+   "value_sar": 121.0153
   },
   {
    "id": 15,
-   "ticker": null,
+   "ticker": "CSX",
    "stake_sar": 100.0,
    "realized_pl_sar": -4.6191,
    "purified_sar": 1.4327,
@@ -210,9 +210,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": 29.3132,
    "purified_sar": 2.9756,
-   "unrealized_pl_sar": -1.6294,
+   "unrealized_pl_sar": -1.8344,
    "closed_trades": 8,
-   "value_sar": 124.7083
+   "value_sar": 124.5033
   },
   {
    "id": 17,
@@ -220,9 +220,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": -26.8458,
    "purified_sar": 0.1214,
-   "unrealized_pl_sar": -8.3587,
+   "unrealized_pl_sar": -10.722,
    "closed_trades": 4,
-   "value_sar": 64.6742
+   "value_sar": 62.3108
   },
   {
    "id": 18,
@@ -230,9 +230,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": 22.0512,
    "purified_sar": 2.2958,
-   "unrealized_pl_sar": -0.7823,
+   "unrealized_pl_sar": -4.2167,
    "closed_trades": 7,
-   "value_sar": 118.9731
+   "value_sar": 115.5387
   },
   {
    "id": 19,
@@ -240,9 +240,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": 11.2927,
    "purified_sar": 1.2985,
-   "unrealized_pl_sar": 0.1191,
+   "unrealized_pl_sar": -7.1721,
    "closed_trades": 7,
-   "value_sar": 110.1133
+   "value_sar": 102.8222
   },
   {
    "id": 20,
@@ -250,9 +250,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": 25.8221,
    "purified_sar": 2.6642,
-   "unrealized_pl_sar": 2.6557,
+   "unrealized_pl_sar": -2.542,
    "closed_trades": 7,
-   "value_sar": 125.8137
+   "value_sar": 120.6159
   },
   {
    "id": 21,
@@ -260,9 +260,9 @@
    "stake_sar": 100.0,
    "realized_pl_sar": -16.5739,
    "purified_sar": 0.1379,
-   "unrealized_pl_sar": -1.1424,
+   "unrealized_pl_sar": -4.623,
    "closed_trades": 5,
-   "value_sar": 82.1458
+   "value_sar": 78.6652
   },
   {
    "id": 22,
@@ -270,13 +270,13 @@
    "stake_sar": 100.0,
    "realized_pl_sar": 1.6816,
    "purified_sar": 1.2698,
-   "unrealized_pl_sar": -0.0378,
+   "unrealized_pl_sar": -3.2612,
    "closed_trades": 4,
-   "value_sar": 100.3741
+   "value_sar": 97.1507
   },
   {
    "id": 23,
-   "ticker": null,
+   "ticker": "LUV",
    "stake_sar": 100.0,
    "realized_pl_sar": 5.3314,
    "purified_sar": 0.7831,
@@ -290,13 +290,13 @@
    "stake_sar": 100.0,
    "realized_pl_sar": 11.0942,
    "purified_sar": 1.1094,
-   "unrealized_pl_sar": 0.8319,
+   "unrealized_pl_sar": -2.7189,
    "closed_trades": 3,
-   "value_sar": 110.8167
+   "value_sar": 107.2659
   },
   {
    "id": 25,
-   "ticker": null,
+   "ticker": "SBUX",
    "stake_sar": 100.0,
    "realized_pl_sar": 9.1678,
    "purified_sar": 0.977,
@@ -305,119 +305,12 @@
    "value_sar": 108.1907
   }
  ],
- "pending_orders": [
-  {
-   "id": "BUY:CSX:2026-12-09",
-   "action": "BUY",
-   "ticker": "CSX",
-   "signal_bar": "2026-12-09",
-   "rsi": 2.1934,
-   "created_utc": "2026-12-10T10:14:32Z"
-  },
-  {
-   "id": "BUY:LUV:2026-12-09",
-   "action": "BUY",
-   "ticker": "LUV",
-   "signal_bar": "2026-12-09",
-   "rsi": 2.9632,
-   "created_utc": "2026-12-10T10:14:32Z"
-  },
-  {
-   "id": "BUY:BA:2026-12-09",
-   "action": "BUY",
-   "ticker": "BA",
-   "signal_bar": "2026-12-09",
-   "rsi": 3.3334,
-   "created_utc": "2026-12-10T10:14:32Z"
-  },
-  {
-   "id": "BUY:SBUX:2026-12-09",
-   "action": "BUY",
-   "ticker": "SBUX",
-   "signal_bar": "2026-12-09",
-   "rsi": 3.4988,
-   "created_utc": "2026-12-10T10:14:32Z"
-  }
- ],
+ "pending_orders": [],
  "watchlist": [
   {
    "ticker": "AA",
-   "price_usd": 36.49,
-   "price_sar": 136.8375,
-   "rsi": 62.67,
-   "status": "FLAT",
-   "slot": null,
-   "pending": null,
-   "signal": null
-  },
-  {
-   "ticker": "AAPL",
-   "price_usd": 352.27,
-   "price_sar": 1321.0125,
-   "rsi": 58.85,
-   "status": "FLAT",
-   "slot": null,
-   "pending": null,
-   "signal": null
-  },
-  {
-   "ticker": "ABT",
-   "price_usd": 105.08,
-   "price_sar": 394.05,
-   "rsi": 34.64,
-   "status": "FLAT",
-   "slot": null,
-   "pending": null,
-   "signal": null
-  },
-  {
-   "ticker": "ACN",
-   "price_usd": 243.7,
-   "price_sar": 913.875,
-   "rsi": 27.53,
-   "status": "FLAT",
-   "slot": null,
-   "pending": null,
-   "signal": "BUY"
-  },
-  {
-   "ticker": "ADBE",
-   "price_usd": 208.1,
-   "price_sar": 780.375,
-   "rsi": 17.58,
-   "status": "HOLDING",
-   "slot": 3,
-   "pending": null,
-   "signal": null,
-   "unrealized_pl_sar": -6.7385,
-   "shares": 0.119477,
-   "entry_bar": "2026-12-01",
-   "stake_sar": 100.0
-  },
-  {
-   "ticker": "ADP",
-   "price_usd": 321.89,
-   "price_sar": 1207.0876,
-   "rsi": 89.33,
-   "status": "FLAT",
-   "slot": null,
-   "pending": null,
-   "signal": null
-  },
-  {
-   "ticker": "AFL",
-   "price_usd": 124.53,
-   "price_sar": 466.9875,
-   "rsi": 38.17,
-   "status": "FLAT",
-   "slot": null,
-   "pending": null,
-   "signal": null
-  },
-  {
-   "ticker": "AIG",
-   "price_usd": 78.79,
-   "price_sar": 295.4625,
+   "price_usd": 34.96,
+   "price_sar": 131.1,
    "rsi": 19.54,
    "status": "FLAT",
    "slot": null,
@@ -425,20 +318,94 @@
    "signal": "BUY"
   },
   {
-   "ticker": "AKAM",
-   "price_usd": 113.8,
-   "price_sar": 426.75,
-   "rsi": 91.39,
+   "ticker": "AAPL",
+   "price_usd": 341.43,
+   "price_sar": 1280.3625,
+   "rsi": 11.85,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
+  },
+  {
+   "ticker": "ABT",
+   "price_usd": 103.18,
+   "price_sar": 386.925,
+   "rsi": 18.58,
+   "status": "FLAT",
+   "slot": null,
+   "pending": null,
+   "signal": "BUY"
+  },
+  {
+   "ticker": "ACN",
+   "price_usd": 240.05,
+   "price_sar": 900.1875,
+   "rsi": 18.37,
+   "status": "FLAT",
+   "slot": null,
+   "pending": null,
+   "signal": "BUY"
+  },
+  {
+   "ticker": "ADBE",
+   "price_usd": 204.02,
+   "price_sar": 765.075,
+   "rsi": 11.84,
+   "status": "HOLDING",
+   "slot": 3,
+   "pending": null,
+   "signal": null,
+   "unrealized_pl_sar": -8.5665,
+   "shares": 0.119477,
+   "entry_bar": "2026-12-01",
+   "stake_sar": 100.0
+  },
+  {
+   "ticker": "ADP",
+   "price_usd": 316.38,
+   "price_sar": 1186.425,
+   "rsi": 12.93,
+   "status": "FLAT",
+   "slot": null,
+   "pending": null,
+   "signal": "BUY"
+  },
+  {
+   "ticker": "AFL",
+   "price_usd": 119.77,
+   "price_sar": 449.1375,
+   "rsi": 3.56,
+   "status": "FLAT",
+   "slot": null,
+   "pending": null,
+   "signal": "BUY"
+  },
+  {
+   "ticker": "AIG",
+   "price_usd": 75.69,
+   "price_sar": 283.8375,
+   "rsi": 3.08,
+   "status": "FLAT",
+   "slot": null,
+   "pending": null,
+   "signal": "BUY"
+  },
+  {
+   "ticker": "AKAM",
+   "price_usd": 107.94,
+   "price_sar": 404.775,
+   "rsi": 28.21,
+   "status": "FLAT",
+   "slot": null,
+   "pending": null,
+   "signal": "BUY"
   },
   {
    "ticker": "ALL",
-   "price_usd": 265.14,
-   "price_sar": 994.2751,
-   "rsi": 25.25,
+   "price_usd": 260.53,
+   "price_sar": 976.9875,
+   "rsi": 6.68,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -446,83 +413,87 @@
   },
   {
    "ticker": "AMAT",
-   "price_usd": 325.98,
-   "price_sar": 1222.425,
-   "rsi": 69.38,
+   "price_usd": 296.9,
+   "price_sar": 1113.375,
+   "rsi": 16.83,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
-  },
-  {
-   "ticker": "AMGN",
-   "price_usd": 481.92,
-   "price_sar": 1807.2001,
-   "rsi": 61.28,
-   "status": "FLAT",
-   "slot": null,
-   "pending": null,
-   "signal": null
-  },
-  {
-   "ticker": "AMZN",
-   "price_usd": 257.55,
-   "price_sar": 965.8125,
-   "rsi": 47.45,
-   "status": "FLAT",
-   "slot": null,
-   "pending": null,
-   "signal": null
-  },
-  {
-   "ticker": "APA",
-   "price_usd": 44.89,
-   "price_sar": 168.3375,
-   "rsi": 49.49,
-   "status": "FLAT",
-   "slot": null,
-   "pending": null,
-   "signal": null
-  },
-  {
-   "ticker": "AXP",
-   "price_usd": 311.72,
-   "price_sar": 1168.95,
-   "rsi": 70.83,
-   "status": "FLAT",
-   "slot": null,
-   "pending": null,
-   "signal": null
-  },
-  {
-   "ticker": "BA",
-   "price_usd": 162.4,
-   "price_sar": 609.0,
-   "rsi": 3.33,
-   "status": "FLAT",
-   "slot": null,
-   "pending": "BUY",
    "signal": "BUY"
   },
   {
+   "ticker": "AMGN",
+   "price_usd": 471.67,
+   "price_sar": 1768.7626,
+   "rsi": 9.56,
+   "status": "FLAT",
+   "slot": null,
+   "pending": null,
+   "signal": "BUY"
+  },
+  {
+   "ticker": "AMZN",
+   "price_usd": 249.89,
+   "price_sar": 937.0875,
+   "rsi": 11.8,
+   "status": "FLAT",
+   "slot": null,
+   "pending": null,
+   "signal": "BUY"
+  },
+  {
+   "ticker": "APA",
+   "price_usd": 43.58,
+   "price_sar": 163.425,
+   "rsi": 12.02,
+   "status": "FLAT",
+   "slot": null,
+   "pending": null,
+   "signal": "BUY"
+  },
+  {
+   "ticker": "AXP",
+   "price_usd": 302.18,
+   "price_sar": 1133.175,
+   "rsi": 12.07,
+   "status": "FLAT",
+   "slot": null,
+   "pending": null,
+   "signal": "BUY"
+  },
+  {
+   "ticker": "BA",
+   "price_usd": 158.04,
+   "price_sar": 592.65,
+   "rsi": 1.02,
+   "status": "HOLDING",
+   "slot": 8,
+   "pending": null,
+   "signal": null,
+   "unrealized_pl_sar": 0.0,
+   "shares": 0.168691,
+   "entry_bar": "2026-12-10",
+   "stake_sar": 100.0
+  },
+  {
    "ticker": "BAC",
-   "price_usd": 46.44,
-   "price_sar": 174.15,
-   "rsi": 1.37,
+   "price_usd": 45.32,
+   "price_sar": 169.95,
+   "rsi": 0.16,
    "status": "HOLDING",
    "slot": 1,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": -0.2148,
+   "unrealized_pl_sar": -2.6207,
    "shares": 0.572841,
    "entry_bar": "2026-12-08",
    "stake_sar": 100.0
   },
   {
    "ticker": "BAX",
-   "price_usd": 25.91,
-   "price_sar": 97.1625,
-   "rsi": 20.82,
+   "price_usd": 25.11,
+   "price_sar": 94.1625,
+   "rsi": 7.52,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -530,9 +501,9 @@
   },
   {
    "ticker": "BBY",
-   "price_usd": 100.92,
-   "price_sar": 378.45,
-   "rsi": 9.76,
+   "price_usd": 99.23,
+   "price_sar": 372.1125,
+   "rsi": 3.91,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -540,9 +511,9 @@
   },
   {
    "ticker": "BIIB",
-   "price_usd": 302.15,
-   "price_sar": 1133.0625,
-   "rsi": 75.03,
+   "price_usd": 301.41,
+   "price_sar": 1130.2875,
+   "rsi": 65.7,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -550,9 +521,9 @@
   },
   {
    "ticker": "BKNG",
-   "price_usd": 155.42,
-   "price_sar": 582.825,
-   "rsi": 89.54,
+   "price_usd": 151.58,
+   "price_sar": 568.425,
+   "rsi": 40.9,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -560,33 +531,33 @@
   },
   {
    "ticker": "BKR",
-   "price_usd": 48.72,
-   "price_sar": 182.7,
-   "rsi": 69.01,
+   "price_usd": 46.72,
+   "price_sar": 175.2,
+   "rsi": 16.21,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "BLK",
-   "price_usd": 1139.51,
-   "price_sar": 4273.1625,
-   "rsi": 61.71,
+   "price_usd": 1091.0601,
+   "price_sar": 4091.4752,
+   "rsi": 7.3,
    "status": "HOLDING",
    "slot": 6,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": 0.3902,
+   "unrealized_pl_sar": -3.8772,
    "shares": 0.023487,
    "entry_bar": "2026-12-08",
    "stake_sar": 100.0
   },
   {
    "ticker": "BRK-B",
-   "price_usd": 571.49,
-   "price_sar": 2143.0875,
-   "rsi": 17.38,
+   "price_usd": 563.55,
+   "price_sar": 2113.3125,
+   "rsi": 6.29,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -594,9 +565,9 @@
   },
   {
    "ticker": "BSX",
-   "price_usd": 43.87,
-   "price_sar": 164.5125,
-   "rsi": 19.29,
+   "price_usd": 42.72,
+   "price_sar": 160.2,
+   "rsi": 3.94,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -604,33 +575,33 @@
   },
   {
    "ticker": "C",
-   "price_usd": 112.55,
-   "price_sar": 422.0625,
-   "rsi": 2.36,
+   "price_usd": 108.99,
+   "price_sar": 408.7125,
+   "rsi": 0.59,
    "status": "HOLDING",
    "slot": 4,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": 0.0,
+   "unrealized_pl_sar": -3.1623,
    "shares": 0.236872,
    "entry_bar": "2026-12-09",
    "stake_sar": 100.0
   },
   {
    "ticker": "CAT",
-   "price_usd": 574.87,
-   "price_sar": 2155.7625,
-   "rsi": 63.61,
+   "price_usd": 530.2,
+   "price_sar": 1988.25,
+   "rsi": 11.5,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "CB",
-   "price_usd": 372.12,
-   "price_sar": 1395.45,
-   "rsi": 13.16,
+   "price_usd": 366.34,
+   "price_sar": 1373.775,
+   "rsi": 5.44,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -638,9 +609,9 @@
   },
   {
    "ticker": "CCL",
-   "price_usd": 29.8,
-   "price_sar": 111.75,
-   "rsi": 83.61,
+   "price_usd": 29.11,
+   "price_sar": 109.1625,
+   "rsi": 41.23,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -648,9 +619,9 @@
   },
   {
    "ticker": "CHTR",
-   "price_usd": 182.07,
-   "price_sar": 682.7625,
-   "rsi": 98.41,
+   "price_usd": 174.56,
+   "price_sar": 654.6,
+   "rsi": 50.41,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -658,39 +629,39 @@
   },
   {
    "ticker": "CI",
-   "price_usd": 268.19,
-   "price_sar": 1005.7125,
-   "rsi": 38.03,
+   "price_usd": 265.29,
+   "price_sar": 994.8375,
+   "rsi": 14.18,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "CL",
-   "price_usd": 99.47,
-   "price_sar": 373.0125,
-   "rsi": 83.96,
+   "price_usd": 98.18,
+   "price_sar": 368.175,
+   "rsi": 21.08,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "CLF",
-   "price_usd": 11.44,
-   "price_sar": 42.9,
-   "rsi": 50.44,
+   "price_usd": 10.84,
+   "price_sar": 40.65,
+   "rsi": 18.75,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "CMCSA",
-   "price_usd": 27.17,
-   "price_sar": 101.8875,
-   "rsi": 84.46,
+   "price_usd": 26.28,
+   "price_sar": 98.55,
+   "rsi": 38.43,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -698,9 +669,9 @@
   },
   {
    "ticker": "CMG",
-   "price_usd": 40.8,
-   "price_sar": 153.0,
-   "rsi": 92.68,
+   "price_usd": 39.4,
+   "price_sar": 147.75,
+   "rsi": 47.37,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -708,9 +679,9 @@
   },
   {
    "ticker": "COF",
-   "price_usd": 173.66,
-   "price_sar": 651.225,
-   "rsi": 4.64,
+   "price_usd": 170.0,
+   "price_sar": 637.5,
+   "rsi": 1.65,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -718,9 +689,9 @@
   },
   {
    "ticker": "COP",
-   "price_usd": 136.12,
-   "price_sar": 510.45,
-   "rsi": 27.05,
+   "price_usd": 135.2,
+   "price_sar": 507.0,
+   "rsi": 12.67,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -728,9 +699,9 @@
   },
   {
    "ticker": "COST",
-   "price_usd": 1081.25,
-   "price_sar": 4054.6875,
-   "rsi": 14.06,
+   "price_usd": 1066.3199,
+   "price_sar": 3998.6998,
+   "rsi": 4.56,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -738,23 +709,23 @@
   },
   {
    "ticker": "CRM",
-   "price_usd": 174.77,
-   "price_sar": 655.3875,
-   "rsi": 14.39,
+   "price_usd": 169.42,
+   "price_sar": 635.325,
+   "rsi": 7.38,
    "status": "HOLDING",
    "slot": 9,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": -4.694,
+   "unrealized_pl_sar": -7.6107,
    "shares": 0.145381,
    "entry_bar": "2026-12-08",
    "stake_sar": 100.0
   },
   {
    "ticker": "CSCO",
-   "price_usd": 120.57,
-   "price_sar": 452.1375,
-   "rsi": 99.85,
+   "price_usd": 116.08,
+   "price_sar": 435.3,
+   "rsi": 45.95,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -762,39 +733,43 @@
   },
   {
    "ticker": "CSX",
-   "price_usd": 49.7,
-   "price_sar": 186.375,
-   "rsi": 2.19,
-   "status": "FLAT",
-   "slot": null,
-   "pending": "BUY",
-   "signal": "BUY"
+   "price_usd": 48.21,
+   "price_sar": 180.7875,
+   "rsi": 0.82,
+   "status": "HOLDING",
+   "slot": 15,
+   "pending": null,
+   "signal": null,
+   "unrealized_pl_sar": 0.0,
+   "shares": 0.552997,
+   "entry_bar": "2026-12-10",
+   "stake_sar": 100.0
   },
   {
    "ticker": "CVS",
-   "price_usd": 83.76,
-   "price_sar": 314.1,
-   "rsi": 46.57,
+   "price_usd": 82.05,
+   "price_sar": 307.6875,
+   "rsi": 14.5,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "CVX",
-   "price_usd": 212.37,
-   "price_sar": 796.3875,
-   "rsi": 46.28,
+   "price_usd": 210.08,
+   "price_sar": 787.8,
+   "rsi": 6.04,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "DAL",
-   "price_usd": 82.14,
-   "price_sar": 308.025,
-   "rsi": 66.71,
+   "price_usd": 80.16,
+   "price_sar": 300.6,
+   "rsi": 34.27,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -802,29 +777,29 @@
   },
   {
    "ticker": "DD",
-   "price_usd": 159.39,
-   "price_sar": 597.7125,
-   "rsi": 70.18,
+   "price_usd": 152.06,
+   "price_sar": 570.225,
+   "rsi": 18.75,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "DE",
-   "price_usd": 663.88,
-   "price_sar": 2489.55,
-   "rsi": 65.75,
+   "price_usd": 634.52,
+   "price_sar": 2379.4501,
+   "rsi": 16.71,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "DG",
-   "price_usd": 134.67,
-   "price_sar": 505.0125,
-   "rsi": 20.47,
+   "price_usd": 134.83,
+   "price_sar": 505.6125,
+   "rsi": 25.77,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -832,9 +807,9 @@
   },
   {
    "ticker": "DHR",
-   "price_usd": 230.65,
-   "price_sar": 864.9375,
-   "rsi": 28.3,
+   "price_usd": 222.15,
+   "price_sar": 833.0625,
+   "rsi": 8.3,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -842,9 +817,9 @@
   },
   {
    "ticker": "DIS",
-   "price_usd": 133.17,
-   "price_sar": 499.3875,
-   "rsi": 91.71,
+   "price_usd": 132.41,
+   "price_sar": 496.5375,
+   "rsi": 37.81,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -852,9 +827,9 @@
   },
   {
    "ticker": "DLTR",
-   "price_usd": 145.84,
-   "price_sar": 546.9,
-   "rsi": 13.47,
+   "price_usd": 144.59,
+   "price_sar": 542.2125,
+   "rsi": 9.38,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -862,9 +837,9 @@
   },
   {
    "ticker": "DUK",
-   "price_usd": 129.78,
-   "price_sar": 486.675,
-   "rsi": 7.67,
+   "price_usd": 129.09,
+   "price_sar": 484.0875,
+   "rsi": 4.31,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -872,19 +847,19 @@
   },
   {
    "ticker": "DVN",
-   "price_usd": 43.45,
-   "price_sar": 162.9375,
-   "rsi": 50.28,
+   "price_usd": 43.08,
+   "price_sar": 161.55,
+   "rsi": 14.86,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "EBAY",
-   "price_usd": 106.58,
-   "price_sar": 399.675,
-   "rsi": 17.19,
+   "price_usd": 101.42,
+   "price_sar": 380.325,
+   "rsi": 3.78,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -892,19 +867,19 @@
   },
   {
    "ticker": "ELV",
-   "price_usd": 387.73,
-   "price_sar": 1453.9875,
-   "rsi": 73.02,
+   "price_usd": 377.63,
+   "price_sar": 1416.1125,
+   "rsi": 20.04,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "EMR",
-   "price_usd": 161.46,
-   "price_sar": 605.475,
-   "rsi": 9.31,
+   "price_usd": 152.84,
+   "price_sar": 573.15,
+   "rsi": 1.26,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -912,39 +887,39 @@
   },
   {
    "ticker": "EOG",
-   "price_usd": 150.11,
-   "price_sar": 562.9125,
-   "rsi": 63.57,
+   "price_usd": 147.93,
+   "price_sar": 554.7375,
+   "rsi": 10.28,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "ETN",
-   "price_usd": 336.56,
-   "price_sar": 1262.1,
-   "rsi": 61.82,
+   "price_usd": 319.93,
+   "price_sar": 1199.7375,
+   "rsi": 18.26,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "EXPE",
-   "price_usd": 259.61,
-   "price_sar": 973.5374,
-   "rsi": 78.48,
+   "price_usd": 248.29,
+   "price_sar": 931.0875,
+   "rsi": 25.86,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "F",
-   "price_usd": 11.52,
-   "price_sar": 43.2,
-   "rsi": 20.03,
+   "price_usd": 11.41,
+   "price_sar": 42.7875,
+   "rsi": 14.54,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -952,43 +927,43 @@
   },
   {
    "ticker": "FCX",
-   "price_usd": 53.89,
-   "price_sar": 202.0875,
-   "rsi": 77.87,
+   "price_usd": 51.36,
+   "price_sar": 192.6,
+   "rsi": 19.88,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "FFIV",
-   "price_usd": 401.31,
-   "price_sar": 1504.9125,
-   "rsi": 53.03,
+   "price_usd": 387.27,
+   "price_sar": 1452.2625,
+   "rsi": 24.45,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "FITB",
-   "price_usd": 48.86,
-   "price_sar": 183.225,
-   "rsi": 1.26,
+   "price_usd": 47.05,
+   "price_sar": 176.4375,
+   "rsi": 0.19,
    "status": "HOLDING",
    "slot": 10,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": -0.7917,
+   "unrealized_pl_sar": -4.4659,
    "shares": 0.54132,
    "entry_bar": "2026-12-08",
    "stake_sar": 100.0
   },
   {
    "ticker": "GE",
-   "price_usd": 346.12,
-   "price_sar": 1297.95,
-   "rsi": 90.1,
+   "price_usd": 335.0,
+   "price_sar": 1256.25,
+   "rsi": 35.05,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -996,9 +971,9 @@
   },
   {
    "ticker": "GILD",
-   "price_usd": 171.57,
-   "price_sar": 643.3875,
-   "rsi": 20.62,
+   "price_usd": 169.39,
+   "price_sar": 635.2125,
+   "rsi": 6.36,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1006,33 +981,33 @@
   },
   {
    "ticker": "GIS",
-   "price_usd": 32.05,
-   "price_sar": 120.1875,
-   "rsi": 2.69,
+   "price_usd": 31.91,
+   "price_sar": 119.6625,
+   "rsi": 2.13,
    "status": "HOLDING",
    "slot": 7,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": -4.6119,
+   "unrealized_pl_sar": -5.0285,
    "shares": 0.793452,
    "entry_bar": "2026-12-01",
    "stake_sar": 100.0
   },
   {
    "ticker": "GLW",
-   "price_usd": 108.51,
-   "price_sar": 406.9125,
-   "rsi": 45.64,
+   "price_usd": 101.04,
+   "price_sar": 378.9,
+   "rsi": 10.77,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "GOOGL",
-   "price_usd": 282.54,
-   "price_sar": 1059.525,
-   "rsi": 16.11,
+   "price_usd": 271.98,
+   "price_sar": 1019.925,
+   "rsi": 3.37,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1040,59 +1015,59 @@
   },
   {
    "ticker": "GS",
-   "price_usd": 816.21,
-   "price_sar": 3060.7876,
-   "rsi": 62.66,
+   "price_usd": 790.64,
+   "price_sar": 2964.9001,
+   "rsi": 18.01,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "HAL",
-   "price_usd": 31.47,
-   "price_sar": 118.0125,
-   "rsi": 40.19,
+   "price_usd": 30.23,
+   "price_sar": 113.3625,
+   "rsi": 5.24,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "HD",
-   "price_usd": 350.62,
-   "price_sar": 1314.825,
-   "rsi": 45.21,
+   "price_usd": 345.15,
+   "price_sar": 1294.3125,
+   "rsi": 15.37,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "HON",
-   "price_usd": 235.83,
-   "price_sar": 884.3625,
-   "rsi": 80.98,
+   "price_usd": 227.16,
+   "price_sar": 851.85,
+   "rsi": 21.59,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "HPQ",
-   "price_usd": 31.11,
-   "price_sar": 116.6625,
-   "rsi": 69.77,
+   "price_usd": 29.35,
+   "price_sar": 110.0625,
+   "rsi": 7.12,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "IBM",
-   "price_usd": 283.59,
-   "price_sar": 1063.4625,
-   "rsi": 73.95,
+   "price_usd": 278.38,
+   "price_sar": 1043.925,
+   "rsi": 42.96,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1100,19 +1075,19 @@
   },
   {
    "ticker": "ILMN",
-   "price_usd": 211.94,
-   "price_sar": 794.775,
-   "rsi": 35.19,
+   "price_usd": 201.6,
+   "price_sar": 756.0,
+   "rsi": 8.65,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "INTU",
-   "price_usd": 284.44,
-   "price_sar": 1066.65,
-   "rsi": 86.95,
+   "price_usd": 279.31,
+   "price_sar": 1047.4125,
+   "rsi": 37.35,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1120,9 +1095,9 @@
   },
   {
    "ticker": "ISRG",
-   "price_usd": 412.63,
-   "price_sar": 1547.3625,
-   "rsi": 17.42,
+   "price_usd": 395.64,
+   "price_sar": 1483.6501,
+   "rsi": 5.04,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1130,47 +1105,47 @@
   },
   {
    "ticker": "ITW",
-   "price_usd": 285.69,
-   "price_sar": 1071.3375,
-   "rsi": 63.77,
+   "price_usd": 275.96,
+   "price_sar": 1034.85,
+   "rsi": 11.33,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "JNJ",
-   "price_usd": 266.58,
-   "price_sar": 999.6749,
-   "rsi": 24.58,
+   "price_usd": 257.19,
+   "price_sar": 964.4625,
+   "rsi": 2.65,
    "status": "HOLDING",
    "slot": 24,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": 0.8319,
+   "unrealized_pl_sar": -2.7189,
    "shares": 0.10084,
    "entry_bar": "2026-12-03",
    "stake_sar": 100.0
   },
   {
    "ticker": "JPM",
-   "price_usd": 312.69,
-   "price_sar": 1172.5875,
-   "rsi": 29.04,
+   "price_usd": 303.18,
+   "price_sar": 1136.925,
+   "rsi": 5.35,
    "status": "HOLDING",
    "slot": 11,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": 0.3723,
+   "unrealized_pl_sar": -2.6797,
    "shares": 0.085578,
    "entry_bar": "2026-12-08",
    "stake_sar": 100.0
   },
   {
    "ticker": "KMB",
-   "price_usd": 106.94,
-   "price_sar": 401.025,
-   "rsi": 11.79,
+   "price_usd": 103.77,
+   "price_sar": 389.1375,
+   "rsi": 3.08,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1178,19 +1153,19 @@
   },
   {
    "ticker": "KO",
-   "price_usd": 96.08,
-   "price_sar": 360.3,
-   "rsi": 39.5,
+   "price_usd": 95.18,
+   "price_sar": 356.925,
+   "rsi": 18.96,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "KR",
-   "price_usd": 68.12,
-   "price_sar": 255.45,
-   "rsi": 17.85,
+   "price_usd": 67.63,
+   "price_sar": 253.6125,
+   "rsi": 12.39,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1198,19 +1173,19 @@
   },
   {
    "ticker": "LIN",
-   "price_usd": 519.96,
-   "price_sar": 1949.8501,
-   "rsi": 42.57,
+   "price_usd": 507.98,
+   "price_sar": 1904.925,
+   "rsi": 9.98,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "LLY",
-   "price_usd": 1407.6899,
-   "price_sar": 5278.8373,
-   "rsi": 24.02,
+   "price_usd": 1369.98,
+   "price_sar": 5137.4249,
+   "rsi": 6.25,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1218,9 +1193,9 @@
   },
   {
    "ticker": "LMT",
-   "price_usd": 621.81,
-   "price_sar": 2331.7875,
-   "rsi": 56.23,
+   "price_usd": 618.35,
+   "price_sar": 2318.8124,
+   "rsi": 30.32,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1228,43 +1203,47 @@
   },
   {
    "ticker": "LOW",
-   "price_usd": 235.15,
-   "price_sar": 881.8125,
-   "rsi": 62.57,
+   "price_usd": 228.39,
+   "price_sar": 856.4625,
+   "rsi": 23.52,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "LULU",
-   "price_usd": 99.64,
-   "price_sar": 373.65,
-   "rsi": 64.35,
+   "price_usd": 94.18,
+   "price_sar": 353.175,
+   "rsi": 21.69,
    "status": "HOLDING",
    "slot": 13,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": -4.0898,
+   "unrealized_pl_sar": -9.3441,
    "shares": 0.256618,
    "entry_bar": "2026-12-01",
    "stake_sar": 100.0
   },
   {
    "ticker": "LUV",
-   "price_usd": 42.84,
-   "price_sar": 160.65,
-   "rsi": 2.96,
-   "status": "FLAT",
-   "slot": null,
-   "pending": "BUY",
-   "signal": "BUY"
+   "price_usd": 40.94,
+   "price_sar": 153.525,
+   "rsi": 1.17,
+   "status": "HOLDING",
+   "slot": 23,
+   "pending": null,
+   "signal": null,
+   "unrealized_pl_sar": 0.0,
+   "shares": 0.651197,
+   "entry_bar": "2026-12-10",
+   "stake_sar": 100.0
   },
   {
    "ticker": "LVS",
-   "price_usd": 37.09,
-   "price_sar": 139.0875,
-   "rsi": 61.78,
+   "price_usd": 36.91,
+   "price_sar": 138.4125,
+   "rsi": 42.29,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1272,29 +1251,29 @@
   },
   {
    "ticker": "MA",
-   "price_usd": 676.7,
-   "price_sar": 2537.625,
-   "rsi": 76.22,
+   "price_usd": 663.34,
+   "price_sar": 2487.5251,
+   "rsi": 11.51,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "MAR",
-   "price_usd": 426.33,
-   "price_sar": 1598.7374,
-   "rsi": 39.37,
+   "price_usd": 421.29,
+   "price_sar": 1579.8375,
+   "rsi": 19.67,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "MCD",
-   "price_usd": 282.3,
-   "price_sar": 1058.625,
-   "rsi": 33.26,
+   "price_usd": 283.32,
+   "price_sar": 1062.45,
+   "rsi": 63.32,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1302,9 +1281,9 @@
   },
   {
    "ticker": "MCK",
-   "price_usd": 1073.41,
-   "price_sar": 4025.2876,
-   "rsi": 35.93,
+   "price_usd": 1081.65,
+   "price_sar": 4056.1876,
+   "rsi": 66.55,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1312,67 +1291,67 @@
   },
   {
    "ticker": "MDLZ",
-   "price_usd": 66.5,
-   "price_sar": 249.375,
-   "rsi": 35.99,
+   "price_usd": 65.34,
+   "price_sar": 245.025,
+   "rsi": 10.2,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "MDT",
-   "price_usd": 93.0,
-   "price_sar": 348.75,
-   "rsi": 15.83,
+   "price_usd": 89.86,
+   "price_sar": 336.975,
+   "rsi": 2.62,
    "status": "HOLDING",
    "slot": 2,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": -3.1847,
+   "unrealized_pl_sar": -6.4527,
    "shares": 0.277535,
    "entry_bar": "2026-11-25",
    "stake_sar": 100.0
   },
   {
    "ticker": "MET",
-   "price_usd": 99.05,
-   "price_sar": 371.4375,
-   "rsi": 29.21,
+   "price_usd": 91.56,
+   "price_sar": 343.35,
+   "rsi": 1.91,
    "status": "HOLDING",
    "slot": 12,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": -0.5121,
+   "unrealized_pl_sar": -8.0333,
    "shares": 0.267778,
    "entry_bar": "2026-12-08",
    "stake_sar": 100.0
   },
   {
    "ticker": "MGM",
-   "price_usd": 33.3,
-   "price_sar": 124.875,
-   "rsi": 46.03,
+   "price_usd": 32.96,
+   "price_sar": 123.6,
+   "rsi": 27.32,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "MO",
-   "price_usd": 78.56,
-   "price_sar": 294.6,
-   "rsi": 36.54,
+   "price_usd": 77.32,
+   "price_sar": 289.95,
+   "rsi": 9.71,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "MRK",
-   "price_usd": 141.91,
-   "price_sar": 532.1625,
-   "rsi": 22.95,
+   "price_usd": 139.48,
+   "price_sar": 523.05,
+   "rsi": 8.82,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1380,19 +1359,19 @@
   },
   {
    "ticker": "MSFT",
-   "price_usd": 457.89,
-   "price_sar": 1717.0876,
-   "rsi": 34.07,
+   "price_usd": 441.6,
+   "price_sar": 1656.0,
+   "rsi": 17.23,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "MU",
-   "price_usd": 739.08,
-   "price_sar": 2771.5501,
-   "rsi": 76.78,
+   "price_usd": 709.77,
+   "price_sar": 2661.6376,
+   "rsi": 48.63,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1400,9 +1379,9 @@
   },
   {
    "ticker": "NEE",
-   "price_usd": 84.91,
-   "price_sar": 318.4125,
-   "rsi": 4.7,
+   "price_usd": 82.43,
+   "price_sar": 309.1125,
+   "rsi": 1.08,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1410,39 +1389,39 @@
   },
   {
    "ticker": "NEM",
-   "price_usd": 114.58,
-   "price_sar": 429.675,
-   "rsi": 78.6,
-   "status": "FLAT",
-   "slot": null,
-   "pending": null,
-   "signal": null
-  },
-  {
-   "ticker": "NKE",
-   "price_usd": 35.25,
-   "price_sar": 132.1875,
-   "rsi": 75.97,
-   "status": "FLAT",
-   "slot": null,
-   "pending": null,
-   "signal": null
-  },
-  {
-   "ticker": "NOC",
-   "price_usd": 572.13,
-   "price_sar": 2145.4875,
-   "rsi": 24.98,
+   "price_usd": 107.53,
+   "price_sar": 403.2375,
+   "rsi": 20.59,
    "status": "FLAT",
    "slot": null,
    "pending": null,
    "signal": "BUY"
   },
   {
+   "ticker": "NKE",
+   "price_usd": 34.09,
+   "price_sar": 127.8375,
+   "rsi": 27.73,
+   "status": "FLAT",
+   "slot": null,
+   "pending": null,
+   "signal": "BUY"
+  },
+  {
+   "ticker": "NOC",
+   "price_usd": 573.97,
+   "price_sar": 2152.3874,
+   "rsi": 50.58,
+   "status": "FLAT",
+   "slot": null,
+   "pending": null,
+   "signal": null
+  },
+  {
    "ticker": "NSC",
-   "price_usd": 329.77,
-   "price_sar": 1236.6375,
-   "rsi": 14.92,
+   "price_usd": 321.31,
+   "price_sar": 1204.9125,
+   "rsi": 3.03,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1450,47 +1429,47 @@
   },
   {
    "ticker": "NTAP",
-   "price_usd": 180.82,
-   "price_sar": 678.075,
-   "rsi": 90.3,
+   "price_usd": 172.75,
+   "price_sar": 647.8125,
+   "rsi": 29.68,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "ORCL",
-   "price_usd": 99.35,
-   "price_sar": 372.5625,
-   "rsi": 62.61,
+   "price_usd": 96.76,
+   "price_sar": 362.85,
+   "rsi": 32.21,
    "status": "HOLDING",
    "slot": 14,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": 2.2324,
+   "unrealized_pl_sar": -0.4321,
    "shares": 0.274336,
    "entry_bar": "2026-12-08",
    "stake_sar": 100.0
   },
   {
    "ticker": "ORLY",
-   "price_usd": 91.14,
-   "price_sar": 341.775,
-   "rsi": 52.16,
+   "price_usd": 90.95,
+   "price_sar": 341.0625,
+   "rsi": 45.81,
    "status": "HOLDING",
    "slot": 16,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": -1.6294,
+   "unrealized_pl_sar": -1.8344,
    "shares": 0.28775,
    "entry_bar": "2026-12-01",
    "stake_sar": 100.0
   },
   {
    "ticker": "OXY",
-   "price_usd": 54.4,
-   "price_sar": 204.0,
-   "rsi": 11.77,
+   "price_usd": 52.58,
+   "price_sar": 197.175,
+   "rsi": 0.85,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1498,23 +1477,23 @@
   },
   {
    "ticker": "PEP",
-   "price_usd": 136.46,
-   "price_sar": 511.725,
-   "rsi": 2.3,
+   "price_usd": 134.17,
+   "price_sar": 503.1375,
+   "rsi": 0.48,
    "status": "HOLDING",
    "slot": 5,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": 0.0,
+   "unrealized_pl_sar": -1.6777,
    "shares": 0.195369,
    "entry_bar": "2026-12-09",
    "stake_sar": 100.0
   },
   {
    "ticker": "PFE",
-   "price_usd": 28.37,
-   "price_sar": 106.3875,
-   "rsi": 16.56,
+   "price_usd": 28.05,
+   "price_sar": 105.1875,
+   "rsi": 7.83,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1522,19 +1501,19 @@
   },
   {
    "ticker": "PG",
-   "price_usd": 176.53,
-   "price_sar": 661.9875,
-   "rsi": 51.35,
+   "price_usd": 173.73,
+   "price_sar": 651.4875,
+   "rsi": 8.84,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "PM",
-   "price_usd": 187.47,
-   "price_sar": 703.0125,
-   "rsi": 27.1,
+   "price_usd": 181.91,
+   "price_sar": 682.1625,
+   "rsi": 4.96,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1542,57 +1521,57 @@
   },
   {
    "ticker": "PNC",
-   "price_usd": 207.95,
-   "price_sar": 779.8125,
-   "rsi": 1.75,
+   "price_usd": 200.75,
+   "price_sar": 752.8125,
+   "rsi": 0.33,
    "status": "HOLDING",
    "slot": 18,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": -0.7823,
+   "unrealized_pl_sar": -4.2167,
    "shares": 0.127201,
    "entry_bar": "2026-12-08",
    "stake_sar": 100.0
   },
   {
    "ticker": "PPG",
-   "price_usd": 123.14,
-   "price_sar": 461.775,
-   "rsi": 36.44,
+   "price_usd": 118.14,
+   "price_sar": 443.025,
+   "rsi": 4.65,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "PRU",
-   "price_usd": 117.65,
-   "price_sar": 441.1875,
-   "rsi": 19.22,
+   "price_usd": 109.08,
+   "price_sar": 409.05,
+   "rsi": 0.87,
    "status": "HOLDING",
    "slot": 19,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": 0.1191,
+   "unrealized_pl_sar": -7.1721,
    "shares": 0.226874,
    "entry_bar": "2026-12-08",
    "stake_sar": 100.0
   },
   {
    "ticker": "QCOM",
-   "price_usd": 160.97,
-   "price_sar": 603.6375,
-   "rsi": 65.51,
+   "price_usd": 151.96,
+   "price_sar": 569.85,
+   "rsi": 19.27,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "REGN",
-   "price_usd": 1052.01,
-   "price_sar": 3945.0375,
-   "rsi": 69.73,
+   "price_usd": 1035.6,
+   "price_sar": 3883.4999,
+   "rsi": 32.48,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1600,23 +1579,23 @@
   },
   {
    "ticker": "ROST",
-   "price_usd": 194.99,
-   "price_sar": 731.2125,
-   "rsi": 8.85,
+   "price_usd": 189.96,
+   "price_sar": 712.35,
+   "rsi": 2.42,
    "status": "HOLDING",
    "slot": 17,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": -8.3587,
+   "unrealized_pl_sar": -10.722,
    "shares": 0.125294,
    "entry_bar": "2026-12-01",
    "stake_sar": 100.0
   },
   {
    "ticker": "RTX",
-   "price_usd": 205.62,
-   "price_sar": 771.075,
-   "rsi": 76.99,
+   "price_usd": 204.72,
+   "price_sar": 767.7,
+   "rsi": 50.2,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1624,19 +1603,23 @@
   },
   {
    "ticker": "SBUX",
-   "price_usd": 108.08,
-   "price_sar": 405.3,
-   "rsi": 3.5,
-   "status": "FLAT",
-   "slot": null,
-   "pending": "BUY",
-   "signal": "BUY"
+   "price_usd": 104.19,
+   "price_sar": 390.7125,
+   "rsi": 0.37,
+   "status": "HOLDING",
+   "slot": 25,
+   "pending": null,
+   "signal": null,
+   "unrealized_pl_sar": 0.0,
+   "shares": 0.255879,
+   "entry_bar": "2026-12-10",
+   "stake_sar": 100.0
   },
   {
    "ticker": "SCHW",
-   "price_usd": 93.41,
-   "price_sar": 350.2875,
-   "rsi": 64.55,
+   "price_usd": 92.46,
+   "price_sar": 346.725,
+   "rsi": 38.54,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1644,29 +1627,29 @@
   },
   {
    "ticker": "SHW",
-   "price_usd": 359.14,
-   "price_sar": 1346.7751,
-   "rsi": 58.96,
+   "price_usd": 344.7,
+   "price_sar": 1292.625,
+   "rsi": 13.18,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "SLB",
-   "price_usd": 48.6,
-   "price_sar": 182.25,
-   "rsi": 68.6,
+   "price_usd": 46.58,
+   "price_sar": 174.675,
+   "rsi": 16.75,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "SO",
-   "price_usd": 94.54,
-   "price_sar": 354.525,
-   "rsi": 7.03,
+   "price_usd": 93.93,
+   "price_sar": 352.2375,
+   "rsi": 3.3,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1674,9 +1657,9 @@
   },
   {
    "ticker": "STT",
-   "price_usd": 158.62,
-   "price_sar": 594.825,
-   "rsi": 18.32,
+   "price_usd": 155.58,
+   "price_sar": 583.425,
+   "rsi": 9.39,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1684,39 +1667,39 @@
   },
   {
    "ticker": "STX",
-   "price_usd": 537.92,
-   "price_sar": 2017.1999,
-   "rsi": 66.67,
-   "status": "FLAT",
-   "slot": null,
-   "pending": null,
-   "signal": null
-  },
-  {
-   "ticker": "SWKS",
-   "price_usd": 78.32,
-   "price_sar": 293.7,
-   "rsi": 53.75,
-   "status": "FLAT",
-   "slot": null,
-   "pending": null,
-   "signal": null
-  },
-  {
-   "ticker": "T",
-   "price_usd": 22.33,
-   "price_sar": 83.7375,
-   "rsi": 4.87,
+   "price_usd": 504.57,
+   "price_sar": 1892.1375,
+   "rsi": 25.5,
    "status": "FLAT",
    "slot": null,
    "pending": null,
    "signal": "BUY"
   },
   {
+   "ticker": "SWKS",
+   "price_usd": 75.41,
+   "price_sar": 282.7875,
+   "rsi": 24.32,
+   "status": "FLAT",
+   "slot": null,
+   "pending": null,
+   "signal": "BUY"
+  },
+  {
+   "ticker": "T",
+   "price_usd": 22.47,
+   "price_sar": 84.2625,
+   "rsi": 33.42,
+   "status": "FLAT",
+   "slot": null,
+   "pending": null,
+   "signal": null
+  },
+  {
    "ticker": "TGT",
-   "price_usd": 171.77,
-   "price_sar": 644.1375,
-   "rsi": 14.34,
+   "price_usd": 164.99,
+   "price_sar": 618.7125,
+   "rsi": 3.98,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1724,19 +1707,19 @@
   },
   {
    "ticker": "TJX",
-   "price_usd": 137.61,
-   "price_sar": 516.0375,
-   "rsi": 59.11,
+   "price_usd": 133.01,
+   "price_sar": 498.7875,
+   "rsi": 9.01,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "TMO",
-   "price_usd": 696.4,
-   "price_sar": 2611.5001,
-   "rsi": 23.09,
+   "price_usd": 673.88,
+   "price_sar": 2527.05,
+   "rsi": 8.02,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1744,23 +1727,23 @@
   },
   {
    "ticker": "TPR",
-   "price_usd": 126.37,
-   "price_sar": 473.8875,
-   "rsi": 59.75,
+   "price_usd": 119.97,
+   "price_sar": 449.8875,
+   "rsi": 18.22,
    "status": "HOLDING",
    "slot": 20,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": 2.6557,
+   "unrealized_pl_sar": -2.542,
    "shares": 0.216572,
    "entry_bar": "2026-12-08",
    "stake_sar": 100.0
   },
   {
    "ticker": "TRV",
-   "price_usd": 406.16,
-   "price_sar": 1523.1,
-   "rsi": 29.48,
+   "price_usd": 390.8,
+   "price_sar": 1465.5,
+   "rsi": 3.75,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1768,19 +1751,19 @@
   },
   {
    "ticker": "TXN",
-   "price_usd": 284.52,
-   "price_sar": 1066.95,
-   "rsi": 72.36,
+   "price_usd": 269.79,
+   "price_sar": 1011.7125,
+   "rsi": 23.35,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "UAL",
-   "price_usd": 106.32,
-   "price_sar": 398.7,
-   "rsi": 73.16,
+   "price_usd": 102.15,
+   "price_sar": 383.0625,
+   "rsi": 34.37,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1788,19 +1771,19 @@
   },
   {
    "ticker": "UNH",
-   "price_usd": 359.68,
-   "price_sar": 1348.8,
-   "rsi": 46.25,
+   "price_usd": 346.02,
+   "price_sar": 1297.575,
+   "rsi": 6.47,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "UNP",
-   "price_usd": 293.05,
-   "price_sar": 1098.9375,
-   "rsi": 6.79,
+   "price_usd": 284.58,
+   "price_sar": 1067.1749,
+   "rsi": 1.49,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1808,97 +1791,97 @@
   },
   {
    "ticker": "USB",
-   "price_usd": 55.37,
-   "price_sar": 207.6375,
-   "rsi": 1.48,
+   "price_usd": 53.42,
+   "price_sar": 200.325,
+   "rsi": 0.3,
    "status": "HOLDING",
    "slot": 21,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": -1.1424,
+   "unrealized_pl_sar": -4.623,
    "shares": 0.475986,
    "entry_bar": "2026-12-08",
    "stake_sar": 100.0
   },
   {
    "ticker": "V",
-   "price_usd": 439.72,
-   "price_sar": 1648.95,
-   "rsi": 95.59,
+   "price_usd": 430.51,
+   "price_sar": 1614.4125,
+   "rsi": 21.9,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "VLO",
-   "price_usd": 347.56,
-   "price_sar": 1303.35,
-   "rsi": 32.52,
+   "price_usd": 345.05,
+   "price_sar": 1293.9375,
+   "rsi": 17.2,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "VRTX",
-   "price_usd": 541.07,
-   "price_sar": 2029.0125,
-   "rsi": 47.04,
+   "price_usd": 524.58,
+   "price_sar": 1967.1751,
+   "rsi": 8.84,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "VZ",
-   "price_usd": 48.4,
-   "price_sar": 181.5,
-   "rsi": 36.65,
+   "price_usd": 48.01,
+   "price_sar": 180.0375,
+   "rsi": 21.01,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "WDC",
-   "price_usd": 315.12,
-   "price_sar": 1181.7,
-   "rsi": 72.78,
+   "price_usd": 296.74,
+   "price_sar": 1112.775,
+   "rsi": 28.86,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "WFC",
-   "price_usd": 79.37,
-   "price_sar": 297.6375,
-   "rsi": 3.5,
+   "price_usd": 76.81,
+   "price_sar": 288.0375,
+   "rsi": 0.35,
    "status": "HOLDING",
    "slot": 22,
    "pending": null,
    "signal": null,
-   "unrealized_pl_sar": -0.0378,
+   "unrealized_pl_sar": -3.2612,
    "shares": 0.335768,
    "entry_bar": "2026-12-08",
    "stake_sar": 100.0
   },
   {
    "ticker": "WMT",
-   "price_usd": 126.22,
-   "price_sar": 473.325,
-   "rsi": 45.23,
+   "price_usd": 124.62,
+   "price_sar": 467.325,
+   "rsi": 9.67,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "WYNN",
-   "price_usd": 84.64,
-   "price_sar": 317.4,
-   "rsi": 88.86,
+   "price_usd": 83.46,
+   "price_sar": 312.975,
+   "rsi": 31.17,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1906,19 +1889,19 @@
   },
   {
    "ticker": "XOM",
-   "price_usd": 163.31,
-   "price_sar": 612.4125,
-   "rsi": 87.73,
+   "price_usd": 161.01,
+   "price_sar": 603.7875,
+   "rsi": 17.98,
    "status": "FLAT",
    "slot": null,
    "pending": null,
-   "signal": null
+   "signal": "BUY"
   },
   {
    "ticker": "YUM",
-   "price_usd": 169.14,
-   "price_sar": 634.275,
-   "rsi": 81.28,
+   "price_usd": 167.96,
+   "price_sar": 629.85,
+   "rsi": 37.28,
    "status": "FLAT",
    "slot": null,
    "pending": null,
@@ -1926,78 +1909,6 @@
   }
  ],
  "trades": [
-  {
-   "timestamp_utc": "2026-11-28T03:47:03Z",
-   "bar_id": "2026-11-27",
-   "action": "SELL",
-   "slot": "7",
-   "ticker": "BKNG",
-   "signal_bar": "2026-11-25",
-   "price_usd": "150.389999",
-   "price_sar": "563.962498",
-   "shares": "0.18397626",
-   "stake_sar": "100.0",
-   "cost_sar": "0.025939",
-   "gross_pl_sar": "3.780709",
-   "net_pl_sar": "3.75477",
-   "purification_sar": "0.375477",
-   "slot_realized_after_sar": "-8.981524",
-   "order_id": "SELL:BKNG:2026-11-25"
-  },
-  {
-   "timestamp_utc": "2026-11-28T03:47:03Z",
-   "bar_id": "2026-11-27",
-   "action": "SELL",
-   "slot": "3",
-   "ticker": "COF",
-   "signal_bar": "2026-11-25",
-   "price_usd": "184.929993",
-   "price_sar": "693.487473",
-   "shares": "0.13525443",
-   "stake_sar": "100.0",
-   "cost_sar": "0.023449",
-   "gross_pl_sar": "-6.17775",
-   "net_pl_sar": "-6.201199",
-   "purification_sar": "0.0",
-   "slot_realized_after_sar": "-24.833561",
-   "order_id": "SELL:COF:2026-11-25"
-  },
-  {
-   "timestamp_utc": "2026-11-28T03:47:03Z",
-   "bar_id": "2026-11-27",
-   "action": "SELL",
-   "slot": "10",
-   "ticker": "DE",
-   "signal_bar": "2026-11-25",
-   "price_usd": "654.23999",
-   "price_sar": "2453.399963",
-   "shares": "0.04076515",
-   "stake_sar": "100.0",
-   "cost_sar": "0.025003",
-   "gross_pl_sar": "0.038217",
-   "net_pl_sar": "0.013214",
-   "purification_sar": "0.001321",
-   "slot_realized_after_sar": "8.952207",
-   "order_id": "SELL:DE:2026-11-25"
-  },
-  {
-   "timestamp_utc": "2026-11-28T03:47:03Z",
-   "bar_id": "2026-11-27",
-   "action": "SELL",
-   "slot": "6",
-   "ticker": "EXPE",
-   "signal_bar": "2026-11-25",
-   "price_usd": "246.619995",
-   "price_sar": "924.824982",
-   "shares": "0.10262134",
-   "stake_sar": "100.0",
-   "cost_sar": "0.023727",
-   "gross_pl_sar": "-5.068217",
-   "net_pl_sar": "-5.091944",
-   "purification_sar": "0.0",
-   "slot_realized_after_sar": "31.971894",
-   "order_id": "SELL:EXPE:2026-11-25"
-  },
   {
    "timestamp_utc": "2026-11-28T03:47:03Z",
    "bar_id": "2026-11-27",
@@ -3365,291 +3276,363 @@
    "purification_sar": "",
    "slot_realized_after_sar": "7.728217",
    "order_id": "BUY:PEP:2026-12-08"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "action": "BUY",
+   "slot": "8",
+   "ticker": "BA",
+   "signal_bar": "2026-12-09",
+   "price_usd": "158.039993",
+   "price_sar": "592.649975",
+   "shares": "0.16869148",
+   "stake_sar": "100.0",
+   "cost_sar": "0.025",
+   "gross_pl_sar": "",
+   "net_pl_sar": "",
+   "purification_sar": "",
+   "slot_realized_after_sar": "30.319173",
+   "order_id": "BUY:BA:2026-12-09"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "action": "BUY",
+   "slot": "15",
+   "ticker": "CSX",
+   "signal_bar": "2026-12-09",
+   "price_usd": "48.209999",
+   "price_sar": "180.787497",
+   "shares": "0.55299731",
+   "stake_sar": "100.0",
+   "cost_sar": "0.025",
+   "gross_pl_sar": "",
+   "net_pl_sar": "",
+   "purification_sar": "",
+   "slot_realized_after_sar": "-4.619135",
+   "order_id": "BUY:CSX:2026-12-09"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "action": "BUY",
+   "slot": "23",
+   "ticker": "LUV",
+   "signal_bar": "2026-12-09",
+   "price_usd": "40.939999",
+   "price_sar": "153.524995",
+   "shares": "0.6511969",
+   "stake_sar": "100.0",
+   "cost_sar": "0.025",
+   "gross_pl_sar": "",
+   "net_pl_sar": "",
+   "purification_sar": "",
+   "slot_realized_after_sar": "5.33138",
+   "order_id": "BUY:LUV:2026-12-09"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "action": "BUY",
+   "slot": "25",
+   "ticker": "SBUX",
+   "signal_bar": "2026-12-09",
+   "price_usd": "104.190002",
+   "price_sar": "390.712509",
+   "shares": "0.25587868",
+   "stake_sar": "100.0",
+   "cost_sar": "0.025",
+   "gross_pl_sar": "",
+   "net_pl_sar": "",
+   "purification_sar": "",
+   "slot_realized_after_sar": "9.167779",
+   "order_id": "BUY:SBUX:2026-12-09"
   }
  ],
  "skipped_recent": [
   {
-   "timestamp_utc": "2026-12-09T06:31:39Z",
-   "bar_id": "2026-12-08",
-   "ticker": "BSX",
-   "rsi": "29.1853",
-   "reason": "valid entry signal but no free slot (23/25 used, ranked #48 by RSI)"
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "CVS",
+   "rsi": "14.497",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #61 by RSI)"
   },
   {
-   "timestamp_utc": "2026-12-09T06:31:39Z",
-   "bar_id": "2026-12-08",
-   "ticker": "ELV",
-   "rsi": "29.6375",
-   "reason": "valid entry signal but no free slot (23/25 used, ranked #49 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "COF",
-   "rsi": "4.6441",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #5 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "NEE",
-   "rsi": "4.7009",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #6 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "T",
-   "rsi": "4.8703",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #7 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "UNP",
-   "rsi": "6.7914",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #8 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "SO",
-   "rsi": "7.0337",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #9 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "DUK",
-   "rsi": "7.6673",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #10 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "EMR",
-   "rsi": "9.3074",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #11 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "BBY",
-   "rsi": "9.7617",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #12 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "OXY",
-   "rsi": "11.7702",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #13 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "KMB",
-   "rsi": "11.7933",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #14 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "CB",
-   "rsi": "13.1551",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #15 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "DLTR",
-   "rsi": "13.4696",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #16 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "COST",
-   "rsi": "14.0584",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #17 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "TGT",
-   "rsi": "14.338",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #18 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "NSC",
-   "rsi": "14.9245",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #19 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "GOOGL",
-   "rsi": "16.1133",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #20 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "PFE",
-   "rsi": "16.5634",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #21 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "EBAY",
-   "rsi": "17.1886",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #22 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "BRK-B",
-   "rsi": "17.376",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #23 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "ISRG",
-   "rsi": "17.4231",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #24 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "KR",
-   "rsi": "17.8469",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #25 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "STT",
-   "rsi": "18.3205",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #26 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "BSX",
-   "rsi": "19.2893",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #27 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "AIG",
-   "rsi": "19.5412",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #28 by RSI)"
-  },
-  {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
    "ticker": "F",
-   "rsi": "20.0282",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #29 by RSI)"
+   "rsi": "14.5401",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #62 by RSI)"
   },
   {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "DG",
-   "rsi": "20.4699",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #30 by RSI)"
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "DVN",
+   "rsi": "14.8574",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #63 by RSI)"
   },
   {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "GILD",
-   "rsi": "20.6203",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #31 by RSI)"
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "HD",
+   "rsi": "15.3655",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #64 by RSI)"
   },
   {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "BAX",
-   "rsi": "20.8198",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #32 by RSI)"
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "BKR",
+   "rsi": "16.2139",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #65 by RSI)"
   },
   {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "MRK",
-   "rsi": "22.9527",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #33 by RSI)"
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "DE",
+   "rsi": "16.7112",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #66 by RSI)"
   },
   {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "TMO",
-   "rsi": "23.0852",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #34 by RSI)"
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "SLB",
+   "rsi": "16.7488",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #67 by RSI)"
   },
   {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "LLY",
-   "rsi": "24.0192",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #35 by RSI)"
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "AMAT",
+   "rsi": "16.8271",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #68 by RSI)"
   },
   {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "NOC",
-   "rsi": "24.9799",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #36 by RSI)"
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "VLO",
+   "rsi": "17.2014",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #69 by RSI)"
   },
   {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "ALL",
-   "rsi": "25.2518",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #37 by RSI)"
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "MSFT",
+   "rsi": "17.2253",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #70 by RSI)"
   },
   {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "COP",
-   "rsi": "27.0487",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #38 by RSI)"
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "XOM",
+   "rsi": "17.9838",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #71 by RSI)"
   },
   {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "PM",
-   "rsi": "27.0983",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #39 by RSI)"
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "GS",
+   "rsi": "18.0073",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #72 by RSI)"
   },
   {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "ETN",
+   "rsi": "18.259",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #73 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
    "ticker": "ACN",
-   "rsi": "27.5308",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #40 by RSI)"
+   "rsi": "18.3746",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #74 by RSI)"
   },
   {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "DHR",
-   "rsi": "28.2983",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #41 by RSI)"
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "ABT",
+   "rsi": "18.5838",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #75 by RSI)"
   },
   {
-   "timestamp_utc": "2026-12-10T10:14:32Z",
-   "bar_id": "2026-12-09",
-   "ticker": "TRV",
-   "rsi": "29.4832",
-   "reason": "valid entry signal but no free slot (21/25 used, ranked #42 by RSI)"
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "DD",
+   "rsi": "18.7475",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #76 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "CLF",
+   "rsi": "18.7476",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #77 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "KO",
+   "rsi": "18.9594",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #78 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "QCOM",
+   "rsi": "19.2731",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #79 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "AA",
+   "rsi": "19.5387",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #80 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "MAR",
+   "rsi": "19.6717",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #81 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "FCX",
+   "rsi": "19.8756",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #82 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "ELV",
+   "rsi": "20.0374",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #83 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "NEM",
+   "rsi": "20.5936",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #84 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "VZ",
+   "rsi": "21.0099",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #85 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "CL",
+   "rsi": "21.0782",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #86 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "HON",
+   "rsi": "21.5933",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #87 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "V",
+   "rsi": "21.9003",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #88 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "TXN",
+   "rsi": "23.3532",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #89 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "LOW",
+   "rsi": "23.5163",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #90 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "SWKS",
+   "rsi": "24.3219",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #91 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "FFIV",
+   "rsi": "24.4469",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #92 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "STX",
+   "rsi": "25.5024",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #93 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "DG",
+   "rsi": "25.7701",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #94 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "EXPE",
+   "rsi": "25.8608",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #95 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "MGM",
+   "rsi": "27.3161",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #96 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "NKE",
+   "rsi": "27.7265",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #97 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "AKAM",
+   "rsi": "28.2069",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #98 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "WDC",
+   "rsi": "28.8605",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #99 by RSI)"
+  },
+  {
+   "timestamp_utc": "2026-12-11T11:27:17Z",
+   "bar_id": "2026-12-10",
+   "ticker": "NTAP",
+   "rsi": "29.6793",
+   "reason": "valid entry signal but no free slot (25/25 used, ranked #100 by RSI)"
   }
  ],
- "skipped_total": 1081,
+ "skipped_total": 1181,
  "weekly": [
   {
    "key": "2026-W42",
@@ -3747,7 +3730,7 @@
    "losses": 3,
    "net_pl_sar": 34.484065,
    "purification_sar": 4.545541,
-   "skipped": 137,
+   "skipped": 237,
    "cumulative_sar": 184.742131
   }
  ],
@@ -3782,11 +3765,11 @@
    "losses": 3,
    "net_pl_sar": 89.182996,
    "purification_sar": 10.015434,
-   "skipped": 243,
+   "skipped": 343,
    "cumulative_sar": 184.742131
   }
  ],
  "universe_size": 150,
  "fetch_failures": [],
- "bar_id": "2026-12-09"
+ "bar_id": "2026-12-10"
 }
