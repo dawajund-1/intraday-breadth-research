@@ -2,7 +2,7 @@
  "schema": 2,
  "initialized_utc": "2026-10-10T18:16:33Z",
  "bar_guard": {
-  "bar_id": "2026-12-10",
+  "bar_id": "2026-12-11",
   "decided": true
  },
  "slots": [
@@ -383,6 +383,6 @@
   }
  ],
  "pending_orders": [],
- "last_run_utc": "2026-12-11T11:27:17Z",
- "last_decided_bar": "2026-12-10"
+ "last_run_utc": "2026-12-12T11:45:33Z",
+ "last_decided_bar": "2026-12-11"
 }
