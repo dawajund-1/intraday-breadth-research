@@ -2,7 +2,7 @@
  "schema": 2,
  "initialized_utc": "2026-10-10T18:16:33Z",
  "bar_guard": {
-  "bar_id": "2026-12-11",
+  "bar_id": "2026-12-14",
   "decided": true
  },
  "slots": [
@@ -382,7 +382,24 @@
    "closed_trades": 4
   }
  ],
- "pending_orders": [],
- "last_run_utc": "2026-12-12T11:45:33Z",
- "last_decided_bar": "2026-12-11"
+ "pending_orders": [
+  {
+   "id": "SELL:MDT:2026-12-14",
+   "action": "SELL",
+   "ticker": "MDT",
+   "signal_bar": "2026-12-14",
+   "rsi": 75.3816,
+   "created_utc": "2026-12-15T15:57:26Z"
+  },
+  {
+   "id": "SELL:PEP:2026-12-14",
+   "action": "SELL",
+   "ticker": "PEP",
+   "signal_bar": "2026-12-14",
+   "rsi": 85.4961,
+   "created_utc": "2026-12-15T15:57:26Z"
+  }
+ ],
+ "last_run_utc": "2026-12-15T15:57:26Z",
+ "last_decided_bar": "2026-12-14"
 }
