@@ -2,7 +2,7 @@
  "schema": 2,
  "initialized_utc": "2026-10-10T18:16:33Z",
  "bar_guard": {
-  "bar_id": "2026-12-14",
+  "bar_id": "2026-12-15",
   "decided": true
  },
  "slots": [
@@ -23,18 +23,10 @@
   },
   {
    "id": 2,
-   "position": {
-    "ticker": "MDT",
-    "entry_bar": "2026-11-25",
-    "entry_px_usd": 96.05999755859375,
-    "shares": 0.2775348810907286,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-11-26T04:00:52Z"
-   },
-   "realized_pl_sar": -28.852960075184924,
+   "position": null,
+   "realized_pl_sar": -30.730034749996477,
    "purified_sar": 0.13765051955748647,
-   "closed_trades": 4
+   "closed_trades": 5
   },
   {
    "id": 3,
@@ -68,18 +60,10 @@
   },
   {
    "id": 5,
-   "position": {
-    "ticker": "PEP",
-    "entry_bar": "2026-12-09",
-    "entry_px_usd": 136.4600067138672,
-    "shares": 0.19536859657277728,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-12-10T10:14:32Z"
-   },
-   "realized_pl_sar": 7.7282174683870295,
-   "purified_sar": 2.4926090312508222,
-   "closed_trades": 8
+   "position": null,
+   "realized_pl_sar": 8.36242341905239,
+   "purified_sar": 2.5560296263173585,
+   "closed_trades": 9
   },
   {
    "id": 6,
@@ -384,22 +368,30 @@
  ],
  "pending_orders": [
   {
-   "id": "SELL:MDT:2026-12-14",
+   "id": "SELL:ORCL:2026-12-15",
    "action": "SELL",
-   "ticker": "MDT",
-   "signal_bar": "2026-12-14",
-   "rsi": 75.3816,
-   "created_utc": "2026-12-15T15:57:26Z"
+   "ticker": "ORCL",
+   "signal_bar": "2026-12-15",
+   "rsi": 95.9649,
+   "created_utc": "2026-12-17T02:06:38Z"
   },
   {
-   "id": "SELL:PEP:2026-12-14",
-   "action": "SELL",
-   "ticker": "PEP",
-   "signal_bar": "2026-12-14",
-   "rsi": 85.4961,
-   "created_utc": "2026-12-15T15:57:26Z"
+   "id": "BUY:OXY:2026-12-15",
+   "action": "BUY",
+   "ticker": "OXY",
+   "signal_bar": "2026-12-15",
+   "rsi": 0.0682,
+   "created_utc": "2026-12-17T02:06:38Z"
+  },
+  {
+   "id": "BUY:COF:2026-12-15",
+   "action": "BUY",
+   "ticker": "COF",
+   "signal_bar": "2026-12-15",
+   "rsi": 0.2035,
+   "created_utc": "2026-12-17T02:06:38Z"
   }
  ],
- "last_run_utc": "2026-12-15T15:57:26Z",
- "last_decided_bar": "2026-12-14"
+ "last_run_utc": "2026-12-17T02:06:38Z",
+ "last_decided_bar": "2026-12-15"
 }
