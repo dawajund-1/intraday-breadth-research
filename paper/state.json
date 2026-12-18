@@ -2,7 +2,7 @@
  "schema": 2,
  "initialized_utc": "2026-10-10T18:16:33Z",
  "bar_guard": {
-  "bar_id": "2026-12-15",
+  "bar_id": "2026-12-16",
   "decided": true
  },
  "slots": [
@@ -23,7 +23,15 @@
   },
   {
    "id": 2,
-   "position": null,
+   "position": {
+    "ticker": "COF",
+    "entry_bar": "2026-12-16",
+    "entry_px_usd": 163.50999450683594,
+    "shares": 0.16304813709039304,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-18T01:17:38Z"
+   },
    "realized_pl_sar": -30.730034749996477,
    "purified_sar": 0.13765051955748647,
    "closed_trades": 5
@@ -60,7 +68,15 @@
   },
   {
    "id": 5,
-   "position": null,
+   "position": {
+    "ticker": "OXY",
+    "entry_bar": "2026-12-16",
+    "entry_px_usd": 48.34000015258789,
+    "shares": 0.5515101347920197,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-18T01:17:38Z"
+   },
    "realized_pl_sar": 8.36242341905239,
    "purified_sar": 2.5560296263173585,
    "closed_trades": 9
@@ -187,18 +203,10 @@
   },
   {
    "id": 14,
-   "position": {
-    "ticker": "ORCL",
-    "entry_bar": "2026-12-08",
-    "entry_px_usd": 97.18000030517578,
-    "shares": 0.27433628232433843,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-12-09T06:31:39Z"
-   },
-   "realized_pl_sar": 23.980880488582073,
-   "purified_sar": 2.533525124469511,
-   "closed_trades": 8
+   "position": null,
+   "realized_pl_sar": 39.63028349666301,
+   "purified_sar": 4.098465425277605,
+   "closed_trades": 9
   },
   {
    "id": 15,
@@ -368,30 +376,22 @@
  ],
  "pending_orders": [
   {
-   "id": "SELL:ORCL:2026-12-15",
+   "id": "SELL:ROST:2026-12-16",
    "action": "SELL",
-   "ticker": "ORCL",
-   "signal_bar": "2026-12-15",
-   "rsi": 95.9649,
-   "created_utc": "2026-12-17T02:06:38Z"
+   "ticker": "ROST",
+   "signal_bar": "2026-12-16",
+   "rsi": 90.541,
+   "created_utc": "2026-12-18T01:17:38Z"
   },
   {
-   "id": "BUY:OXY:2026-12-15",
+   "id": "BUY:SO:2026-12-16",
    "action": "BUY",
-   "ticker": "OXY",
-   "signal_bar": "2026-12-15",
-   "rsi": 0.0682,
-   "created_utc": "2026-12-17T02:06:38Z"
-  },
-  {
-   "id": "BUY:COF:2026-12-15",
-   "action": "BUY",
-   "ticker": "COF",
-   "signal_bar": "2026-12-15",
-   "rsi": 0.2035,
-   "created_utc": "2026-12-17T02:06:38Z"
+   "ticker": "SO",
+   "signal_bar": "2026-12-16",
+   "rsi": 0.1598,
+   "created_utc": "2026-12-18T01:17:38Z"
   }
  ],
- "last_run_utc": "2026-12-17T02:06:38Z",
- "last_decided_bar": "2026-12-15"
+ "last_run_utc": "2026-12-18T01:17:38Z",
+ "last_decided_bar": "2026-12-16"
 }
