@@ -2,7 +2,7 @@
  "schema": 2,
  "initialized_utc": "2026-10-10T18:16:33Z",
  "bar_guard": {
-  "bar_id": "2026-12-21",
+  "bar_id": "2026-12-22",
   "decided": true
  },
  "slots": [
@@ -23,7 +23,15 @@
   },
   {
    "id": 2,
-   "position": null,
+   "position": {
+    "ticker": "BBY",
+    "entry_bar": "2026-12-22",
+    "entry_px_usd": 92.52999877929688,
+    "shares": 0.2881227747942545,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-24T02:18:36Z"
+   },
    "realized_pl_sar": -26.56166340358351,
    "purified_sar": 0.5544876541987833,
    "closed_trades": 6
@@ -45,7 +53,15 @@
   },
   {
    "id": 4,
-   "position": null,
+   "position": {
+    "ticker": "EBAY",
+    "entry_bar": "2026-12-22",
+    "entry_px_usd": 101.12999725341797,
+    "shares": 0.2636210889355972,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-24T02:18:36Z"
+   },
    "realized_pl_sar": 19.599745752370907,
    "purified_sar": 3.035532407827806,
    "closed_trades": 9
@@ -53,21 +69,29 @@
   {
    "id": 5,
    "position": {
-    "ticker": "OXY",
-    "entry_bar": "2026-12-16",
-    "entry_px_usd": 48.34000015258789,
-    "shares": 0.5515101347920197,
+    "ticker": "HD",
+    "entry_bar": "2026-12-22",
+    "entry_px_usd": 330.44000244140625,
+    "shares": 0.08068030445172074,
     "basis_sar": 99.975,
     "stake_sar": 100.0,
-    "opened_utc": "2026-12-18T01:17:38Z"
+    "opened_utc": "2026-12-24T02:18:36Z"
    },
-   "realized_pl_sar": 8.36242341905239,
-   "purified_sar": 2.5560296263173585,
-   "closed_trades": 9
+   "realized_pl_sar": 16.670040382886896,
+   "purified_sar": 3.386791322700809,
+   "closed_trades": 10
   },
   {
    "id": 6,
-   "position": null,
+   "position": {
+    "ticker": "KO",
+    "entry_bar": "2026-12-22",
+    "entry_px_usd": 93.27999877929688,
+    "shares": 0.28580617869730374,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-24T02:18:36Z"
+   },
    "realized_pl_sar": 35.27921643131792,
    "purified_sar": 4.3822361322761685,
    "closed_trades": 11
@@ -90,17 +114,17 @@
   {
    "id": 8,
    "position": {
-    "ticker": "BA",
-    "entry_bar": "2026-12-10",
-    "entry_px_usd": 158.0399932861328,
-    "shares": 0.16869147768015802,
+    "ticker": "LLY",
+    "entry_bar": "2026-12-22",
+    "entry_px_usd": 1321.719970703125,
+    "shares": 0.02017068712808923,
     "basis_sar": 99.975,
     "stake_sar": 100.0,
-    "opened_utc": "2026-12-11T11:27:17Z"
+    "opened_utc": "2026-12-24T02:18:36Z"
    },
-   "realized_pl_sar": 30.319172728846482,
-   "purified_sar": 3.238600931251804,
-   "closed_trades": 8
+   "realized_pl_sar": 32.178841908243726,
+   "purified_sar": 3.4245678491915283,
+   "closed_trades": 9
   },
   {
    "id": 9,
@@ -119,21 +143,45 @@
   },
   {
    "id": 10,
-   "position": null,
+   "position": {
+    "ticker": "LOW",
+    "entry_bar": "2026-12-22",
+    "entry_px_usd": 216.63999938964844,
+    "shares": 0.12306130019899675,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-24T02:18:36Z"
+   },
    "realized_pl_sar": 18.9242569647445,
    "purified_sar": 3.6689342270755323,
    "closed_trades": 10
   },
   {
    "id": 11,
-   "position": null,
+   "position": {
+    "ticker": "MDT",
+    "entry_bar": "2026-12-22",
+    "entry_px_usd": 93.0999984741211,
+    "shares": 0.28635875872125444,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-24T02:18:36Z"
+   },
    "realized_pl_sar": 2.171504102747676,
    "purified_sar": 1.4466233538319402,
    "closed_trades": 8
   },
   {
    "id": 12,
-   "position": null,
+   "position": {
+    "ticker": "TGT",
+    "entry_bar": "2026-12-22",
+    "entry_px_usd": 160.63999938964844,
+    "shares": 0.16596115600905534,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-24T02:18:36Z"
+   },
    "realized_pl_sar": -11.630160492519806,
    "purified_sar": 1.2086531873593431,
    "closed_trades": 5
@@ -156,32 +204,32 @@
   {
    "id": 14,
    "position": {
-    "ticker": "SO",
-    "entry_bar": "2026-12-17",
-    "entry_px_usd": 91.69999694824219,
-    "shares": 0.29073065307785756,
+    "ticker": "TJX",
+    "entry_bar": "2026-12-22",
+    "entry_px_usd": 137.50999450683594,
+    "shares": 0.19387681670421905,
     "basis_sar": 99.975,
     "stake_sar": 100.0,
-    "opened_utc": "2026-12-19T01:04:05Z"
+    "opened_utc": "2026-12-24T02:18:36Z"
    },
-   "realized_pl_sar": 39.63028349666301,
-   "purified_sar": 4.098465425277605,
-   "closed_trades": 9
+   "realized_pl_sar": 40.815154213777035,
+   "purified_sar": 4.216952496989007,
+   "closed_trades": 10
   },
   {
    "id": 15,
    "position": {
-    "ticker": "CSX",
-    "entry_bar": "2026-12-10",
-    "entry_px_usd": 48.209999084472656,
-    "shares": 0.5529973139656537,
+    "ticker": "YUM",
+    "entry_bar": "2026-12-22",
+    "entry_px_usd": 164.2899932861328,
+    "shares": 0.16227403426554454,
     "basis_sar": 99.975,
     "stake_sar": 100.0,
-    "opened_utc": "2026-12-11T11:27:17Z"
+    "opened_utc": "2026-12-24T02:18:36Z"
    },
-   "realized_pl_sar": -4.6191347023420235,
-   "purified_sar": 1.4326683197517283,
-   "closed_trades": 10
+   "realized_pl_sar": -4.125823079244668,
+   "purified_sar": 1.4819994820614637,
+   "closed_trades": 11
   },
   {
    "id": 16,
@@ -221,18 +269,10 @@
   },
   {
    "id": 20,
-   "position": {
-    "ticker": "TPR",
-    "entry_bar": "2026-12-08",
-    "entry_px_usd": 123.0999984741211,
-    "shares": 0.21657189545460995,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-12-09T06:31:39Z"
-   },
-   "realized_pl_sar": 25.82212937549538,
+   "position": null,
+   "realized_pl_sar": 25.277493515111402,
    "purified_sar": 2.664178148315158,
-   "closed_trades": 7
+   "closed_trades": 8
   },
   {
    "id": 21,
@@ -250,18 +290,10 @@
   },
   {
    "id": 23,
-   "position": {
-    "ticker": "LUV",
-    "entry_bar": "2026-12-10",
-    "entry_px_usd": 40.939998626708984,
-    "shares": 0.6511968953171188,
-    "basis_sar": 99.975,
-    "stake_sar": 100.0,
-    "opened_utc": "2026-12-11T11:27:17Z"
-   },
-   "realized_pl_sar": 5.331380432138758,
-   "purified_sar": 0.7831401007992724,
-   "closed_trades": 5
+   "position": null,
+   "realized_pl_sar": 6.551494606262935,
+   "purified_sar": 0.9051515182116902,
+   "closed_trades": 6
   },
   {
    "id": 24,
@@ -296,134 +328,78 @@
  ],
  "pending_orders": [
   {
-   "id": "SELL:BA:2026-12-21",
+   "id": "SELL:ADBE:2026-12-22",
    "action": "SELL",
-   "ticker": "BA",
-   "signal_bar": "2026-12-21",
-   "rsi": 95.0815,
-   "created_utc": "2026-12-22T03:07:43Z"
+   "ticker": "ADBE",
+   "signal_bar": "2026-12-22",
+   "rsi": 73.6934,
+   "created_utc": "2026-12-24T02:18:36Z"
   },
   {
-   "id": "SELL:CSX:2026-12-21",
+   "id": "SELL:ORLY:2026-12-22",
    "action": "SELL",
-   "ticker": "CSX",
-   "signal_bar": "2026-12-21",
-   "rsi": 79.8974,
-   "created_utc": "2026-12-22T03:07:43Z"
+   "ticker": "ORLY",
+   "signal_bar": "2026-12-22",
+   "rsi": 83.6114,
+   "created_utc": "2026-12-24T02:18:36Z"
   },
   {
-   "id": "SELL:LUV:2026-12-21",
-   "action": "SELL",
-   "ticker": "LUV",
-   "signal_bar": "2026-12-21",
-   "rsi": 74.6589,
-   "created_utc": "2026-12-22T03:07:43Z"
-  },
-  {
-   "id": "SELL:OXY:2026-12-21",
-   "action": "SELL",
-   "ticker": "OXY",
-   "signal_bar": "2026-12-21",
-   "rsi": 90.6767,
-   "created_utc": "2026-12-22T03:07:43Z"
-  },
-  {
-   "id": "SELL:SO:2026-12-21",
-   "action": "SELL",
-   "ticker": "SO",
-   "signal_bar": "2026-12-21",
-   "rsi": 77.5906,
-   "created_utc": "2026-12-22T03:07:43Z"
-  },
-  {
-   "id": "SELL:TPR:2026-12-21",
-   "action": "SELL",
-   "ticker": "TPR",
-   "signal_bar": "2026-12-21",
-   "rsi": 90.9435,
-   "created_utc": "2026-12-22T03:07:43Z"
-  },
-  {
-   "id": "BUY:LLY:2026-12-21",
+   "id": "BUY:KMB:2026-12-22",
    "action": "BUY",
-   "ticker": "LLY",
-   "signal_bar": "2026-12-21",
-   "rsi": 0.9254,
-   "created_utc": "2026-12-22T03:07:43Z"
+   "ticker": "KMB",
+   "signal_bar": "2026-12-22",
+   "rsi": 7.9637,
+   "created_utc": "2026-12-24T02:18:36Z"
   },
   {
-   "id": "BUY:MDT:2026-12-21",
+   "id": "BUY:WYNN:2026-12-22",
    "action": "BUY",
-   "ticker": "MDT",
-   "signal_bar": "2026-12-21",
-   "rsi": 15.6973,
-   "created_utc": "2026-12-22T03:07:43Z"
+   "ticker": "WYNN",
+   "signal_bar": "2026-12-22",
+   "rsi": 13.7921,
+   "created_utc": "2026-12-24T02:18:36Z"
   },
   {
-   "id": "BUY:YUM:2026-12-21",
+   "id": "BUY:AMAT:2026-12-22",
    "action": "BUY",
-   "ticker": "YUM",
-   "signal_bar": "2026-12-21",
-   "rsi": 17.3011,
-   "created_utc": "2026-12-22T03:07:43Z"
+   "ticker": "AMAT",
+   "signal_bar": "2026-12-22",
+   "rsi": 15.0498,
+   "created_utc": "2026-12-24T02:18:36Z"
   },
   {
-   "id": "BUY:HD:2026-12-21",
+   "id": "BUY:VRTX:2026-12-22",
    "action": "BUY",
-   "ticker": "HD",
-   "signal_bar": "2026-12-21",
-   "rsi": 20.4024,
-   "created_utc": "2026-12-22T03:07:43Z"
+   "ticker": "VRTX",
+   "signal_bar": "2026-12-22",
+   "rsi": 15.4494,
+   "created_utc": "2026-12-24T02:18:36Z"
   },
   {
-   "id": "BUY:TJX:2026-12-21",
+   "id": "BUY:MGM:2026-12-22",
    "action": "BUY",
-   "ticker": "TJX",
-   "signal_bar": "2026-12-21",
-   "rsi": 22.4002,
-   "created_utc": "2026-12-22T03:07:43Z"
+   "ticker": "MGM",
+   "signal_bar": "2026-12-22",
+   "rsi": 16.2228,
+   "created_utc": "2026-12-24T02:18:36Z"
   },
   {
-   "id": "BUY:TGT:2026-12-21",
+   "id": "BUY:ROST:2026-12-22",
    "action": "BUY",
-   "ticker": "TGT",
-   "signal_bar": "2026-12-21",
-   "rsi": 23.7219,
-   "created_utc": "2026-12-22T03:07:43Z"
+   "ticker": "ROST",
+   "signal_bar": "2026-12-22",
+   "rsi": 17.3762,
+   "created_utc": "2026-12-24T02:18:36Z"
   },
   {
-   "id": "BUY:EBAY:2026-12-21",
+   "id": "BUY:MU:2026-12-22",
    "action": "BUY",
-   "ticker": "EBAY",
-   "signal_bar": "2026-12-21",
-   "rsi": 24.8966,
-   "created_utc": "2026-12-22T03:07:43Z"
-  },
-  {
-   "id": "BUY:BBY:2026-12-21",
-   "action": "BUY",
-   "ticker": "BBY",
-   "signal_bar": "2026-12-21",
-   "rsi": 26.4377,
-   "created_utc": "2026-12-22T03:07:43Z"
-  },
-  {
-   "id": "BUY:KO:2026-12-21",
-   "action": "BUY",
-   "ticker": "KO",
-   "signal_bar": "2026-12-21",
-   "rsi": 27.938,
-   "created_utc": "2026-12-22T03:07:43Z"
-  },
-  {
-   "id": "BUY:LOW:2026-12-21",
-   "action": "BUY",
-   "ticker": "LOW",
-   "signal_bar": "2026-12-21",
-   "rsi": 28.3895,
-   "created_utc": "2026-12-22T03:07:43Z"
+   "ticker": "MU",
+   "signal_bar": "2026-12-22",
+   "rsi": 21.1417,
+   "created_utc": "2026-12-24T02:18:36Z"
   }
  ],
- "last_run_utc": "2026-12-22T03:07:43Z",
- "last_decided_bar": "2026-12-21"
+ "last_run_utc": "2026-12-24T02:18:36Z",
+ "last_decided_bar": "2026-12-22"
 }
