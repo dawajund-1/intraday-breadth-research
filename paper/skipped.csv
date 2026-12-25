@@ -1546,3 +1546,4 @@ timestamp_utc,bar_id,ticker,rsi,reason
 2026-12-24T02:18:36Z,2026-12-22,STX,29.2088,"valid entry signal but no free slot (18/25 used, ranked #15 by RSI)"
 2026-12-24T02:18:36Z,2026-12-22,MDLZ,29.2696,"valid entry signal but no free slot (18/25 used, ranked #16 by RSI)"
 2026-12-24T02:18:36Z,2026-12-22,QCOM,29.7248,"valid entry signal but no free slot (18/25 used, ranked #17 by RSI)"
+2026-12-25T02:15:13Z,2026-12-23,EXPE,24.833,"valid entry signal but no free slot (23/25 used, ranked #3 by RSI)"

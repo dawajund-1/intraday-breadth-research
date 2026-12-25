@@ -2,7 +2,7 @@
  "schema": 2,
  "initialized_utc": "2026-10-10T18:16:33Z",
  "bar_guard": {
-  "bar_id": "2026-12-22",
+  "bar_id": "2026-12-23",
   "decided": true
  },
  "slots": [
@@ -39,17 +39,17 @@
   {
    "id": 3,
    "position": {
-    "ticker": "ADBE",
-    "entry_bar": "2026-12-01",
-    "entry_px_usd": 223.13999938964844,
-    "shares": 0.11947656212656944,
+    "ticker": "AMAT",
+    "entry_bar": "2026-12-23",
+    "entry_px_usd": 302.1199951171875,
+    "shares": 0.08824308364515566,
     "basis_sar": 99.975,
     "stake_sar": 100.0,
-    "opened_utc": "2026-12-02T17:18:17Z"
+    "opened_utc": "2026-12-25T02:15:13Z"
    },
-   "realized_pl_sar": -17.558768902567806,
+   "realized_pl_sar": -25.682249257196517,
    "purified_sar": 1.1318833636012642,
-   "closed_trades": 7
+   "closed_trades": 8
   },
   {
    "id": 4,
@@ -234,49 +234,89 @@
   {
    "id": 16,
    "position": {
-    "ticker": "ORLY",
-    "entry_bar": "2026-12-01",
-    "entry_px_usd": 92.6500015258789,
-    "shares": 0.28774959051191545,
+    "ticker": "KMB",
+    "entry_bar": "2026-12-23",
+    "entry_px_usd": 101.5199966430664,
+    "shares": 0.2626083617174826,
     "basis_sar": 99.975,
     "stake_sar": 100.0,
-    "opened_utc": "2026-12-02T17:18:17Z"
+    "opened_utc": "2026-12-25T02:15:13Z"
    },
-   "realized_pl_sar": 29.313246243589276,
+   "realized_pl_sar": 24.973087696874956,
    "purified_sar": 2.975576594201128,
-   "closed_trades": 8
+   "closed_trades": 9
   },
   {
    "id": 17,
-   "position": null,
+   "position": {
+    "ticker": "MGM",
+    "entry_bar": "2026-12-23",
+    "entry_px_usd": 32.869998931884766,
+    "shares": 0.8110739539495115,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-25T02:15:13Z"
+   },
    "realized_pl_sar": -33.71481148001942,
    "purified_sar": 0.12136385516319592,
    "closed_trades": 5
   },
   {
    "id": 18,
-   "position": null,
+   "position": {
+    "ticker": "MU",
+    "entry_bar": "2026-12-23",
+    "entry_px_usd": 771.030029296875,
+    "shares": 0.0345771227928853,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-25T02:15:13Z"
+   },
    "realized_pl_sar": 17.533965430697307,
    "purified_sar": 2.295816816542735,
    "closed_trades": 8
   },
   {
    "id": 19,
-   "position": null,
+   "position": {
+    "ticker": "ROST",
+    "entry_bar": "2026-12-23",
+    "entry_px_usd": 196.16000366210938,
+    "shares": 0.13590945912665525,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-25T02:15:13Z"
+   },
    "realized_pl_sar": 3.9953524834274248,
    "purified_sar": 1.2984717174916014,
    "closed_trades": 8
   },
   {
    "id": 20,
-   "position": null,
+   "position": {
+    "ticker": "VRTX",
+    "entry_bar": "2026-12-23",
+    "entry_px_usd": 522.3099975585938,
+    "shares": 0.051042484586960694,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-25T02:15:13Z"
+   },
    "realized_pl_sar": 25.277493515111402,
    "purified_sar": 2.664178148315158,
    "closed_trades": 8
   },
   {
    "id": 21,
-   "position": null,
+   "position": {
+    "ticker": "WYNN",
+    "entry_bar": "2026-12-23",
+    "entry_px_usd": 78.88999938964844,
+    "shares": 0.3379389048835282,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2026-12-25T02:15:13Z"
+   },
    "realized_pl_sar": -22.64839622712873,
    "purified_sar": 0.1378883895890084,
    "closed_trades": 6
@@ -328,78 +368,86 @@
  ],
  "pending_orders": [
   {
-   "id": "SELL:ADBE:2026-12-22",
+   "id": "SELL:JNJ:2026-12-23",
    "action": "SELL",
-   "ticker": "ADBE",
-   "signal_bar": "2026-12-22",
-   "rsi": 73.6934,
-   "created_utc": "2026-12-24T02:18:36Z"
+   "ticker": "JNJ",
+   "signal_bar": "2026-12-23",
+   "rsi": 91.3142,
+   "created_utc": "2026-12-25T02:15:13Z"
   },
   {
-   "id": "SELL:ORLY:2026-12-22",
+   "id": "SELL:KO:2026-12-23",
    "action": "SELL",
-   "ticker": "ORLY",
-   "signal_bar": "2026-12-22",
-   "rsi": 83.6114,
-   "created_utc": "2026-12-24T02:18:36Z"
+   "ticker": "KO",
+   "signal_bar": "2026-12-23",
+   "rsi": 76.7775,
+   "created_utc": "2026-12-25T02:15:13Z"
   },
   {
-   "id": "BUY:KMB:2026-12-22",
-   "action": "BUY",
-   "ticker": "KMB",
-   "signal_bar": "2026-12-22",
-   "rsi": 7.9637,
-   "created_utc": "2026-12-24T02:18:36Z"
+   "id": "SELL:LLY:2026-12-23",
+   "action": "SELL",
+   "ticker": "LLY",
+   "signal_bar": "2026-12-23",
+   "rsi": 80.4782,
+   "created_utc": "2026-12-25T02:15:13Z"
   },
   {
-   "id": "BUY:WYNN:2026-12-22",
-   "action": "BUY",
-   "ticker": "WYNN",
-   "signal_bar": "2026-12-22",
-   "rsi": 13.7921,
-   "created_utc": "2026-12-24T02:18:36Z"
+   "id": "SELL:LOW:2026-12-23",
+   "action": "SELL",
+   "ticker": "LOW",
+   "signal_bar": "2026-12-23",
+   "rsi": 73.3074,
+   "created_utc": "2026-12-25T02:15:13Z"
   },
   {
-   "id": "BUY:AMAT:2026-12-22",
-   "action": "BUY",
-   "ticker": "AMAT",
-   "signal_bar": "2026-12-22",
-   "rsi": 15.0498,
-   "created_utc": "2026-12-24T02:18:36Z"
+   "id": "SELL:LULU:2026-12-23",
+   "action": "SELL",
+   "ticker": "LULU",
+   "signal_bar": "2026-12-23",
+   "rsi": 91.0087,
+   "created_utc": "2026-12-25T02:15:13Z"
   },
   {
-   "id": "BUY:VRTX:2026-12-22",
-   "action": "BUY",
-   "ticker": "VRTX",
-   "signal_bar": "2026-12-22",
-   "rsi": 15.4494,
-   "created_utc": "2026-12-24T02:18:36Z"
+   "id": "SELL:MDT:2026-12-23",
+   "action": "SELL",
+   "ticker": "MDT",
+   "signal_bar": "2026-12-23",
+   "rsi": 84.4043,
+   "created_utc": "2026-12-25T02:15:13Z"
   },
   {
-   "id": "BUY:MGM:2026-12-22",
-   "action": "BUY",
-   "ticker": "MGM",
-   "signal_bar": "2026-12-22",
-   "rsi": 16.2228,
-   "created_utc": "2026-12-24T02:18:36Z"
+   "id": "SELL:SBUX:2026-12-23",
+   "action": "SELL",
+   "ticker": "SBUX",
+   "signal_bar": "2026-12-23",
+   "rsi": 78.6652,
+   "created_utc": "2026-12-25T02:15:13Z"
   },
   {
-   "id": "BUY:ROST:2026-12-22",
-   "action": "BUY",
-   "ticker": "ROST",
-   "signal_bar": "2026-12-22",
-   "rsi": 17.3762,
-   "created_utc": "2026-12-24T02:18:36Z"
+   "id": "SELL:YUM:2026-12-23",
+   "action": "SELL",
+   "ticker": "YUM",
+   "signal_bar": "2026-12-23",
+   "rsi": 71.5833,
+   "created_utc": "2026-12-25T02:15:13Z"
   },
   {
-   "id": "BUY:MU:2026-12-22",
+   "id": "BUY:SWKS:2026-12-23",
    "action": "BUY",
-   "ticker": "MU",
-   "signal_bar": "2026-12-22",
-   "rsi": 21.1417,
-   "created_utc": "2026-12-24T02:18:36Z"
+   "ticker": "SWKS",
+   "signal_bar": "2026-12-23",
+   "rsi": 21.2644,
+   "created_utc": "2026-12-25T02:15:13Z"
+  },
+  {
+   "id": "BUY:MAR:2026-12-23",
+   "action": "BUY",
+   "ticker": "MAR",
+   "signal_bar": "2026-12-23",
+   "rsi": 22.9123,
+   "created_utc": "2026-12-25T02:15:13Z"
   }
  ],
- "last_run_utc": "2026-12-24T02:18:36Z",
- "last_decided_bar": "2026-12-22"
+ "last_run_utc": "2026-12-25T02:15:13Z",
+ "last_decided_bar": "2026-12-23"
 }
