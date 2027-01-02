@@ -2,7 +2,7 @@
  "schema": 2,
  "initialized_utc": "2026-10-10T18:16:33Z",
  "bar_guard": {
-  "bar_id": "2026-12-30",
+  "bar_id": "2026-12-31",
   "decided": true
  },
  "slots": [
@@ -368,7 +368,15 @@
   },
   {
    "id": 25,
-   "position": null,
+   "position": {
+    "ticker": "SCHW",
+    "entry_bar": "2026-12-31",
+    "entry_px_usd": 92.25,
+    "shares": 0.2889972899728997,
+    "basis_sar": 99.975,
+    "stake_sar": 100.0,
+    "opened_utc": "2027-01-02T02:29:32Z"
+   },
    "realized_pl_sar": 11.512270234707131,
    "purified_sar": 1.2114837961082985,
    "closed_trades": 5
@@ -376,14 +384,14 @@
  ],
  "pending_orders": [
   {
-   "id": "BUY:SCHW:2026-12-30",
-   "action": "BUY",
-   "ticker": "SCHW",
-   "signal_bar": "2026-12-30",
-   "rsi": 6.7554,
-   "created_utc": "2027-01-01T02:31:49Z"
+   "id": "SELL:FCX:2026-12-31",
+   "action": "SELL",
+   "ticker": "FCX",
+   "signal_bar": "2026-12-31",
+   "rsi": 91.6256,
+   "created_utc": "2027-01-02T02:29:32Z"
   }
  ],
- "last_run_utc": "2027-01-01T02:31:49Z",
- "last_decided_bar": "2026-12-30"
+ "last_run_utc": "2027-01-02T02:29:32Z",
+ "last_decided_bar": "2026-12-31"
 }
